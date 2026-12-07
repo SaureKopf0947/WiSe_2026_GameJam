@@ -807,9 +807,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player_Controller
   moveSpeed: 10
-  dashForce: 0
   characterController: {fileID: 0}
   playerInput: {fileID: 0}
+  dashCooldown: 1
+  dashForce: 5
+  canDash: 1
+  isDashing: 0
+  dashTime: 0.2
 --- !u!143 &1385170370
 CharacterController:
   m_ObjectHideFlags: 0
