@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.Utilities;
 
 public class Player_Controller : MonoBehaviour
 {
@@ -24,12 +25,14 @@ public class Player_Controller : MonoBehaviour
     void Move()     //Definiert Move
     {
         Vector2 moveInput = playerInput.actions.FindAction("Move").ReadValue<Vector2>();
-        Vector3 moveDirection = new Vector3(moveInput.x, 0f, moveInput.y);
-        //                                            x  y  z
+        Vector3 moveDirection = Vector3.ClampMagnitude(new (moveInput.x, 0f, moveInput.y), 1f);
+        
         
         characterController.Move(moveDirection * (moveSpeed * Time.deltaTime));
             
     }
+    
+    
     
     
 }
