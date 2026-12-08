@@ -818,6 +818,7 @@ GameObject:
   - component: {fileID: 1385170370}
   - component: {fileID: 1385170369}
   - component: {fileID: 1385170372}
+  - component: {fileID: 1385170373}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -915,7 +916,7 @@ MonoBehaviour:
   dashCooldown: 0.8
   dashForce: 20
   canDash: 1
-  isDashing: 0
+  isDashing: 1
   dashTime: 0.2
 --- !u!143 &1385170370
 CharacterController:
@@ -984,6 +985,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 659fe91c526c4e249ba898aac0da4265, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TestInteractable
+--- !u!114 &1385170373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1385170364}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77b90b401442f7c45b0381ce493d000e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerLook
+  playerCamera: {fileID: 1327443148}
+  rotateSpeed: 10
 --- !u!1 &1716601511
 GameObject:
   m_ObjectHideFlags: 0
