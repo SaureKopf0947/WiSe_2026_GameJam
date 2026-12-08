@@ -127,5 +127,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6fff14e3096217f4eb155c39e9148730, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pfeil
-  arrowSpeed: 0
-  lifeTime: 0
+  arrowSpeed: 15
+  lifeTime: 1.5
