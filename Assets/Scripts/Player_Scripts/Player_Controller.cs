@@ -8,8 +8,8 @@ using System.Collections;
 
 public class Player_Controller : MonoBehaviour
 {
-    [Header("Movement")]                            // Variablen deklariereung 
-    public float moveSpeed = 0f;
+    [Header("Movement")]                            //Move Variablen
+    public float moveSpeed = 7f;
     
     public CharacterController characterController;
     public PlayerInput playerInput;
@@ -20,14 +20,14 @@ public class Player_Controller : MonoBehaviour
         playerInput = GetComponent<PlayerInput>();
     }
 
-    void Update() // Frägt immer Move ab
+    void Update() //Frägt alles ab type shiiii
     {
         Dash();
         Move();
 
     }
     
-    void Move()     //Definiert Move
+    void Move()     //Move logik 
     {
         if (isDashing == true)
         {
@@ -43,15 +43,15 @@ public class Player_Controller : MonoBehaviour
             
     }
     
-    [Header("Dash")]
+    [Header("Dash")]                    // Dash Variablen 
     private Vector3 dashDirection;
-    public float dashCooldown = 1f;
+    public float dashCooldown = 0.8f;
     public float dashForce = 20f;
     public bool canDash = true;
     public bool isDashing = false;
     public float dashTime = 0.2f;
 
-    IEnumerator DashRoutine()
+    IEnumerator DashRoutine()                   //Coroutine für dash timers
     {
         isDashing = true;
         canDash = false;
@@ -62,7 +62,7 @@ public class Player_Controller : MonoBehaviour
         yield return new WaitForSeconds(dashCooldown);
         canDash = true;
     }
-    void Dash()
+    void Dash()                     //Dash logik
     {
         
         if (canDash && !isDashing && playerInput.actions["Dash"].triggered)
