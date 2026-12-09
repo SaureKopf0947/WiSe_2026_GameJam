@@ -1,27 +1,40 @@
-using System;
+using Player_Scripts;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class Shooting : MonoBehaviour
+namespace Shooting
 {
-    public GameObject pfeil;
-    public Transform firePoint;
-    public int maxAmmo = 5;
-    private int currentAmmo = 0;
-
-    private void Start()
+    public class Shooting : MonoBehaviour
     {
-        currentAmmo = maxAmmo;
+        public GameObject pfeil;
+        public Transform firePoint;
+        public int maxAmmo = 5;
+        private int currentAmmo = 0;
+        private PlayerDIe _playerDIe;
         
-    }
+        
 
-    private void Update()
-    {
-        if (Mouse.current == null) return;
-        if (Mouse.current.leftButton.wasPressedThisFrame && (currentAmmo > 0))
+        private void Start()
         {
-            Instantiate(pfeil, firePoint.position, firePoint.rotation);
-            currentAmmo--;
+            currentAmmo = maxAmmo;
+            _playerDIe = GetComponent<PlayerDIe>();
+
+        }
+
+        private void Update()
+        {
+            if (Mouse.current == null) return;
+            if (Mouse.current.leftButton.wasPressedThisFrame && (currentAmmo > 0))
+            {
+                Instantiate(pfeil, firePoint.position, firePoint.rotation);
+                currentAmmo--;
+            
+            }
+
+            if (currentAmmo <= 0)
+            {
+                Die();
+            }
         }
     }
 }

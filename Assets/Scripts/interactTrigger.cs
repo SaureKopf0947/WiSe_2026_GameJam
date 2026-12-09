@@ -13,7 +13,7 @@ public class interactTrigger : MonoBehaviour
         if (interactable != null)
         {
             playerInteract.SetCurrentInteractable(interactable);
-            Debug.Log(other.gameObject.name);
+            Debug.Log("FÜLL MICH");
         }
     }
     void OnTriggerExit(Collider other)
@@ -22,7 +22,7 @@ public class interactTrigger : MonoBehaviour
         if (interactable != null)
         {
             playerInteract.ClearCurrentInteractable(interactable);
-            Debug.Log(other.gameObject.name);
+            Debug.Log("LEER MICH");
         }
     }
 }

@@ -76,9 +76,10 @@ public class Player_Controller : MonoBehaviour
             
             StartCoroutine(DashRoutine());
         }
-        
+             
+    }
         
     }
     
     
-}
+
