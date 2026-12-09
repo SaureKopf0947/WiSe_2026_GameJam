@@ -2614,7 +2614,7 @@ GameObject:
   - component: {fileID: 474481320}
   - component: {fileID: 474481321}
   m_Layer: 0
-  m_Name: MimicWhack
+  m_Name: ChasingMimic
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
