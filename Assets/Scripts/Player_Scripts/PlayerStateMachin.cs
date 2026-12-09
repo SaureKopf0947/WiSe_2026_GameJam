@@ -8,7 +8,6 @@ public class PlayerStateMachin : MonoBehaviour
     {
         Moving, 
         Aiming,
-        Dead
     }
 
     private void Update()

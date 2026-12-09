@@ -11,30 +11,36 @@ namespace Shooting
         public int maxAmmo = 5;
         public int currentAmmo = 0;
         private PlayerDIe _playerDIe;
-        
+        public PlayerStateMachin stateMachine;
         
 
         private void Start()
         {
             currentAmmo = maxAmmo;
             _playerDIe = GetComponent<PlayerDIe>();
-
+            stateMachine = GetComponent<PlayerStateMachin>();
         }
-
+        
+        
         private void Update()
         {
-            if (Mouse.current == null) return;
-            if (Mouse.current.leftButton.wasPressedThisFrame && (currentAmmo > 0))
+            if (stateMachine._playerState == PlayerStateMachin.PlayerState.Aiming)
             {
-                Instantiate(pfeil, firePoint.position, firePoint.rotation);
-                currentAmmo--;
-            
-            }
 
-            if (currentAmmo <= 0)
-            {
-                _playerDIe.Die();
+
+                if (Mouse.current == null) return;
+                if (Mouse.current.leftButton.wasPressedThisFrame && (currentAmmo > 0))
+                {
+                    Instantiate(pfeil, firePoint.position, firePoint.rotation);
+                    currentAmmo--;
+
+                }
+
+                if (currentAmmo <= 0)
+                {
+                    _playerDIe.Die();
+                }
             }
-        }
+        }      
     }
 }

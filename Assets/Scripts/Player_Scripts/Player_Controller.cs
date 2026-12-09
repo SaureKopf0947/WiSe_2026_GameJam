@@ -14,11 +14,13 @@ public class Player_Controller : MonoBehaviour
     public CharacterController characterController;
     public PlayerInput playerInput;
     public float rotateSpeed = 0f;
+    public PlayerStateMachin stateMachine;
     
     void Start()
     {
         characterController = GetComponent<CharacterController>();  
         playerInput = GetComponent<PlayerInput>();
+        stateMachine = GetComponent<PlayerStateMachin>();
     }
 
     void Update() //Frägt alles ab type shiiii
@@ -30,16 +32,18 @@ public class Player_Controller : MonoBehaviour
     
     void Move()     //Move logik 
     {
-        if (isDashing == true)
+        if (stateMachine._playerState == PlayerStateMachin.PlayerState.Moving)
         {
-            characterController.Move(dashDirection * (dashForce * Time.deltaTime));
-            return;
-        }
+            if (isDashing == true)
+            {
+                characterController.Move(dashDirection * (dashForce * Time.deltaTime));
+                return;
+            }
 
-        
+
             Vector2 moveInput = playerInput.actions.FindAction("Move").ReadValue<Vector2>();
-            Vector3 moveDirection = Vector3.ClampMagnitude(new (moveInput.x, 0f, moveInput.y), 1f);
-            
+            Vector3 moveDirection = Vector3.ClampMagnitude(new(moveInput.x, 0f, moveInput.y), 1f);
+
             characterController.Move(moveDirection * (moveSpeed * Time.deltaTime));
 
             if (moveInput.x != 0 || moveInput.y != 0)
@@ -47,7 +51,7 @@ public class Player_Controller : MonoBehaviour
                 Quaternion lookRotation = Quaternion.LookRotation(moveDirection);
                 transform.rotation = Quaternion.Slerp(transform.rotation, lookRotation, rotateSpeed * Time.deltaTime);
             }
-            
+        }
     }
     
     [Header("Dash")]                    // Dash Variablen 
@@ -71,19 +75,22 @@ public class Player_Controller : MonoBehaviour
     }
     void Dash()                     //Dash logik
     {
-        
-        if (canDash && !isDashing && playerInput.actions["Dash"].triggered)
+        if (stateMachine._playerState == PlayerStateMachin.PlayerState.Moving)
         {
-            Vector2 moveInput = playerInput.actions["Move"].ReadValue<Vector2>();
-            Vector3 inputDirection = Vector3.ClampMagnitude(new (moveInput.x, 0f, moveInput.y), 1f);
+
+            if (canDash && !isDashing && playerInput.actions["Dash"].triggered)
+            {
+                Vector2 moveInput = playerInput.actions["Move"].ReadValue<Vector2>();
+                Vector3 inputDirection = Vector3.ClampMagnitude(new (moveInput.x, 0f, moveInput.y), 1f);
+                
+                dashDirection = inputDirection.sqrMagnitude > 0.01f ? inputDirection.normalized : transform.forward;
             
-            dashDirection = inputDirection.sqrMagnitude > 0.01f ? inputDirection.normalized : transform.forward;
+                Debug.Log(dashDirection);
             
-            Debug.Log(dashDirection);
-            
-            StartCoroutine(DashRoutine());
-        }
-             
+                StartCoroutine(DashRoutine());
+            }
+        
+        }     
     }
         
 }
