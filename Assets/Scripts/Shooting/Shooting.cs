@@ -33,7 +33,7 @@ namespace Shooting
 
             if (currentAmmo <= 0)
             {
-                Die();
+                _playerDIe.Die();
             }
         }
     }
