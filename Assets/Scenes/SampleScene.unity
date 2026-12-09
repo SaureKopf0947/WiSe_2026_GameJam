@@ -2752,6 +2752,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MimicAttack
   telegraphDuration: 0.8
+  telegraphTimer: 0
   isTelegraphing: 0
 --- !u!1 &480626961 stripped
 GameObject:
