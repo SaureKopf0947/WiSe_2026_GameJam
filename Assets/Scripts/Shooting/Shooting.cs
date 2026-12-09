@@ -9,7 +9,7 @@ namespace Shooting
         public GameObject pfeil;
         public Transform firePoint;
         public int maxAmmo = 5;
-        private int currentAmmo = 0;
+        public int currentAmmo = 0;
         private PlayerDIe _playerDIe;
         
         

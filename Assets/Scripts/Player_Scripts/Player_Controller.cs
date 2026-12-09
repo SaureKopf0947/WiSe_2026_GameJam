@@ -9,10 +9,11 @@ using System.Collections;
 public class Player_Controller : MonoBehaviour
 {
     [Header("Movement")]                            //Move Variablen
-    public float moveSpeed = 7f;
+    public float moveSpeed = 5f;
     
     public CharacterController characterController;
     public PlayerInput playerInput;
+    public float rotateSpeed = 0f;
     
     void Start()
     {
@@ -40,6 +41,12 @@ public class Player_Controller : MonoBehaviour
             Vector3 moveDirection = Vector3.ClampMagnitude(new (moveInput.x, 0f, moveInput.y), 1f);
             
             characterController.Move(moveDirection * (moveSpeed * Time.deltaTime));
+
+            if (moveInput.x != 0 || moveInput.y != 0)
+            {
+                Quaternion lookRotation = Quaternion.LookRotation(moveDirection);
+                transform.rotation = Quaternion.Slerp(transform.rotation, lookRotation, rotateSpeed * Time.deltaTime);
+            }
             
     }
     
@@ -79,7 +86,7 @@ public class Player_Controller : MonoBehaviour
              
     }
         
-    }
+}
     
     
 
