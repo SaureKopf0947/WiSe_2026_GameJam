@@ -2612,6 +2612,7 @@ GameObject:
   - component: {fileID: 474481315}
   - component: {fileID: 474481319}
   - component: {fileID: 474481320}
+  - component: {fileID: 474481321}
   m_Layer: 0
   m_Name: MimicWhack
   m_TagString: Untagged
@@ -2738,6 +2739,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyStateMachine
   enemyState: 2
+--- !u!114 &474481321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474481314}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2471cbbcf9ce0c54b91cbf5664b6d2a3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MimicAttack
+  telegraphDuration: 0.8
+  isTelegraphing: 0
 --- !u!1 &480626961 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -2895315890546285883, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
