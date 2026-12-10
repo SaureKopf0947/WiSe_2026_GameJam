@@ -3079,7 +3079,7 @@ RectTransform:
   m_GameObject: {fileID: 300874591}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.78529996, y: 0.78529996, z: 0.78529996}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1392596064}
@@ -5658,6 +5658,7 @@ MonoBehaviour:
   playerPrefab: {fileID: 2402600414000568023, guid: 3c508c27698a8ff4b94ca7145efb6ede, type: 3}
   playerSpawnArea: {fileID: 217850224433351461}
   spawnedPlayer: {fileID: 0}
+  cmPlayer: {fileID: 785696310}
 --- !u!1 &642684809 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5431414505838471830, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
@@ -13141,7 +13142,7 @@ RectTransform:
   m_GameObject: {fileID: 1508465752}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.78529996, y: 0.78529996, z: 0.78529996}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2033956612}
@@ -14259,12 +14260,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96

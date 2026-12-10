@@ -51,6 +51,7 @@ public class S_GameController : MonoBehaviour
     void StartState()
     {
         spawnedPlayer = Instantiate(playerPrefab, playerSpawnArea.position, playerSpawnArea.rotation);
+        spawnedPlayer.GetComponent<Shooting.Shooting>().gameController = this;
         cmPlayer.Follow = spawnedPlayer.transform;
         currentState = GameState.Play;
     }
@@ -62,11 +63,11 @@ public class S_GameController : MonoBehaviour
 
     void WinState()
     {
-        
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Win");
     }
 
     void DeathState()
     {
-        
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Death");
     }
 }

@@ -13,6 +13,7 @@ namespace Shooting
         private PlayerDIe _playerDIe;
         public PlayerStateMachin stateMachine;
         
+        public S_GameController gameController;
 
         private void Start()
         {
@@ -38,6 +39,7 @@ namespace Shooting
 
                 if (currentAmmo <= 0)
                 {
+                    gameController.currentState = S_GameController.GameState.Death;
                     _playerDIe.Die();
                 }
             }
