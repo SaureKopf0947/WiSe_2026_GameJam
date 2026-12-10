@@ -2,9 +2,11 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using Unity.VisualScripting;
 
+
 public class S_PauseMenu : MonoBehaviour
 {
     
+    public S_GameController gameController;
     public PlayerInput playerInput;
     private InputAction pauseAction;
     public bool gamePaused = false;
@@ -16,14 +18,21 @@ public class S_PauseMenu : MonoBehaviour
     public GameObject audioManager;
     
     
-    
-    void Start()
+    void Update()
     {
-        playerInput = FindAnyObjectByType<PlayerInput>();
-
-        pauseAction = playerInput.actions.FindAction("Pause");
-        pauseAction.performed += pausePressed;
+        FindPlayerInput();
     }
+
+    void FindPlayerInput()
+    {
+        if (gameController.spawnedPlayer != null)
+        {
+            playerInput = gameController.spawnedPlayer.GetComponentInChildren<PlayerInput>();
+            pauseAction = playerInput.actions.FindAction("Pause");
+            pauseAction.performed += pausePressed;
+        }
+    }
+    
     
     void pausePressed(InputAction.CallbackContext obj)
     {
@@ -96,8 +105,6 @@ public class S_PauseMenu : MonoBehaviour
     }
     
     
-    
-    
     private void OnDestroy()
     {
         if (pauseAction != null)
@@ -105,14 +112,4 @@ public class S_PauseMenu : MonoBehaviour
             pauseAction.performed -= pausePressed;
         }
     }
-    /*
-    private void OnDestroy()
-    {
-        if (playerInput != null)
-        {
-            playerInput.actions.FindAction("Pause").performed -= pausePressed;
-        }
-    }
-    */
-
 }

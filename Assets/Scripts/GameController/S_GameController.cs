@@ -1,0 +1,72 @@
+using Unity.Cinemachine;
+using UnityEngine;
+
+public class S_GameController : MonoBehaviour
+{
+
+    public enum GameState
+    {
+        Start,
+        Play,
+        Win,
+        Death,
+    }
+    public GameState currentState;
+    public GameObject playerPrefab;
+    public Transform playerSpawnArea;
+    public GameObject spawnedPlayer;
+    public CinemachineCamera cmPlayer;
+
+    
+    
+    void Start()
+    {
+        currentState = GameState.Start;
+    }
+    
+    
+    void Update()
+    {
+        switch (currentState)
+        {
+            case GameState.Start: // Start state behaviour
+                StartState();
+                break;
+
+            case GameState.Play:                 // Play state behaviour
+                PlayState();
+                break;
+            
+            case GameState.Win:                  // Win state behaviour
+                WinState();
+                break;
+
+            case GameState.Death:               // Death state behaviour
+                DeathState();
+                break;
+            
+        }
+    }
+
+    void StartState()
+    {
+        spawnedPlayer = Instantiate(playerPrefab, playerSpawnArea.position, playerSpawnArea.rotation);
+        cmPlayer.Follow = spawnedPlayer.transform;
+        currentState = GameState.Play;
+    }
+
+    void PlayState()
+    {
+        
+    }
+
+    void WinState()
+    {
+        
+    }
+
+    void DeathState()
+    {
+        
+    }
+}
