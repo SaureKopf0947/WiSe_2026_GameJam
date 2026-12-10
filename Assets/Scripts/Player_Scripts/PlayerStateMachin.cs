@@ -25,6 +25,5 @@ public class PlayerStateMachin : MonoBehaviour
                 Debug.Log("Moving");
             }
         }
-        
     }
 }

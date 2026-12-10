@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Utilities;
 using UnityEngine.UI;
 using System.Collections;
+using Player_Scripts;
 
 public class Player_Controller : MonoBehaviour
 {
@@ -92,7 +93,14 @@ public class Player_Controller : MonoBehaviour
         
         }     
     }
-        
+
+    void OnControllerColliderHit(ControllerColliderHit hit)
+    {
+        if (hit.gameObject.CompareTag("Enemy"))
+        {
+            GetComponent<PlayerDIe>().Die();
+        }
+    }
 }
     
     
