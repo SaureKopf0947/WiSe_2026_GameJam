@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using Unity.VisualScripting;
 
 public class S_PauseMenu : MonoBehaviour
 {
@@ -12,6 +13,8 @@ public class S_PauseMenu : MonoBehaviour
     public GameObject optionsMenu;
     public GameObject controlsMenu;
     
+    public GameObject audioManager;
+    
     
     
     void Start()
@@ -21,15 +24,6 @@ public class S_PauseMenu : MonoBehaviour
         pauseAction = playerInput.actions.FindAction("Pause");
         pauseAction.performed += pausePressed;
     }
-    
-    /*
-    void Start()
-    {
-        playerInput = FindAnyObjectByType<PlayerInput>();
-
-        playerInput.actions.FindAction("Pause").performed += pausePressed;
-    }
-    */
     
     void pausePressed(InputAction.CallbackContext obj)
     {
@@ -58,6 +52,7 @@ public class S_PauseMenu : MonoBehaviour
 
     public void ResumeGame()
     {
+        CustomEvent.Trigger(audioManager, "Click_Sound");
         gamePaused = false;
         Time.timeScale = 1;
         pauseMenu.SetActive(false);
@@ -65,12 +60,14 @@ public class S_PauseMenu : MonoBehaviour
 
     public void OptionsMenu()
     {
+        CustomEvent.Trigger(audioManager, "Click_Sound");
         pauseMenu.SetActive(false);
         optionsMenu.SetActive(true);
     }
     
     public void ReturnHome()
     {
+        CustomEvent.Trigger(audioManager, "Click_Sound");
         gamePaused = false;
         Time.timeScale = 1;
         UnityEngine.SceneManagement.SceneManager.LoadScene("Main_Menu");
@@ -78,12 +75,14 @@ public class S_PauseMenu : MonoBehaviour
 
     public void ControlsMenu()
     {
+        CustomEvent.Trigger(audioManager, "Click_Sound");
         controlsMenu.SetActive(true);
         optionsMenu.SetActive(false);
     }
 
     public void BackC()
     {
+        CustomEvent.Trigger(audioManager, "Click_Sound");
         optionsMenu.SetActive(true);
         controlsMenu.SetActive(false);
         
@@ -91,6 +90,7 @@ public class S_PauseMenu : MonoBehaviour
 
     public void BackO()
     {
+        CustomEvent.Trigger(audioManager, "Click_Sound");
         pauseMenu.SetActive(true);
         optionsMenu.SetActive(false);
     }
