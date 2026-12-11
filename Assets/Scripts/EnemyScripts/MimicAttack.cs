@@ -16,6 +16,7 @@ public class MimicAttack : MonoBehaviour
     public Color telegraphColor;
     private Color _originalColor;
     private PlayerDIe killPlayer;
+    public S_GameController gameController;
 
     //REINSTE PSYCHOSE DIESER SCHEISS CODE, ICH HASSE ALLES BITTE HILF MIR ICH KANN NICHT MEHR
     private void Start()
@@ -44,7 +45,8 @@ public class MimicAttack : MonoBehaviour
             {
                 if (Vector3.Distance(transform.position, target.position) <= attackRange)
                 {
-                    target.GetComponent<PlayerDIe>().Die();
+                    target.GetComponentInChildren<PlayerDIe>().Die();
+                    gameController.currentState = S_GameController.GameState.Death;
                 }
 
             }

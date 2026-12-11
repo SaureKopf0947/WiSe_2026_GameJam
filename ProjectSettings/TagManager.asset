@@ -5,7 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - MainMenu_Controller
-  - Enemy
+  - Player_SpawnArea
   layers:
   - Default
   - TransparentFX
