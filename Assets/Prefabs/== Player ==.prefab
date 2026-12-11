@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3085498738006538221}
   - component: {fileID: 7456613718558670273}
   - component: {fileID: 3795537036638476660}
+  - component: {fileID: 3665138103955963283}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -91,6 +92,18 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &3665138103955963283
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1795478873951087649}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c72829a6c19af1ecb2ed5215ae02eed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player_Scripts.PlayerDIe
 --- !u!1 &2402600414000568023
 GameObject:
   m_ObjectHideFlags: 0
@@ -106,7 +119,6 @@ GameObject:
   - component: {fileID: 2895434648027369049}
   - component: {fileID: 1487927546943852261}
   - component: {fileID: 5124036886161014610}
-  - component: {fileID: 7407514513955531878}
   - component: {fileID: 4777837083334157479}
   m_Layer: 0
   m_Name: == Player ==
@@ -253,18 +265,7 @@ MonoBehaviour:
   maxAmmo: 5
   currentAmmo: 0
   stateMachine: {fileID: 0}
---- !u!114 &7407514513955531878
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2402600414000568023}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7c72829a6c19af1ecb2ed5215ae02eed, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player_Scripts.PlayerDIe
+  gameController: {fileID: 0}
 --- !u!114 &4777837083334157479
 MonoBehaviour:
   m_ObjectHideFlags: 0

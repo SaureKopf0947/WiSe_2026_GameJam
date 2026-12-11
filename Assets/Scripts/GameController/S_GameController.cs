@@ -51,6 +51,16 @@ public class S_GameController : MonoBehaviour
     void StartState()
     {
         spawnedPlayer = Instantiate(playerPrefab, playerSpawnArea.position, playerSpawnArea.rotation);
+        MimicAttack mimicAttack = FindAnyObjectByType<MimicAttack>();
+        if (mimicAttack != null)
+        {
+            mimicAttack.target = spawnedPlayer.transform;
+        }
+        MimicChase mimicChase = FindAnyObjectByType<MimicChase>();
+        if (mimicChase != null)
+        {
+            mimicChase.target = spawnedPlayer.transform;
+        }
         spawnedPlayer.GetComponent<Shooting.Shooting>().gameController = this;
         cmPlayer.Follow = spawnedPlayer.transform;
         currentState = GameState.Play;

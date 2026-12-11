@@ -6,6 +6,7 @@ public class MimicChase : MonoBehaviour
     public NavMeshAgent enemyAgent;
     private EnemyStateMachine _enemyState;
     public Transform target;
+    public S_GameController gameController;
     
 
     void Start()
