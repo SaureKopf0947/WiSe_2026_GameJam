@@ -10,6 +10,7 @@ public class Player_Controller : MonoBehaviour
 {
     [Header("Movement")]                            //Move Variablen
     public float moveSpeed = 5f;
+    public float gravityForce = -15f;
     
     public CharacterController characterController;
     public PlayerInput playerInput;
@@ -43,8 +44,17 @@ public class Player_Controller : MonoBehaviour
 
             Vector2 moveInput = playerInput.actions.FindAction("Move").ReadValue<Vector2>();
             Vector3 moveDirection = Vector3.ClampMagnitude(new(moveInput.x, 0f, moveInput.y), 1f);
-
-            characterController.Move(moveDirection * (moveSpeed * Time.deltaTime));
+            
+            
+            if (characterController.isGrounded) // Ground check      true = grounded
+            {
+                characterController.Move(moveDirection * (Time.deltaTime *  moveSpeed));
+            }
+            else
+            {
+                characterController.Move(new Vector3(0, gravityForce * Time.deltaTime, 0) + moveDirection * (Time.deltaTime *  moveSpeed));
+                //                                  Gravity
+            }
 
             if (moveInput.x != 0 || moveInput.y != 0)
             {
