@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2489588342741369052}
   - component: {fileID: 4789416251068329261}
   - component: {fileID: 186023065149089291}
+  - component: {fileID: -3624386671516747451}
   m_Layer: 0
   m_Name: Pfeil
   m_TagString: Untagged
@@ -107,7 +108,7 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
@@ -127,5 +128,32 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6fff14e3096217f4eb155c39e9148730, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pfeil
-  arrowSpeed: 15
-  lifeTime: 1.5
+  arrowSpeed: 10
+  lifeTime: 1
+--- !u!54 &-3624386671516747451
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3311814130250100970}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0

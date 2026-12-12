@@ -13,4 +13,13 @@ public class Pfeil : MonoBehaviour
     {
         transform.Translate(Vector3.forward * (arrowSpeed * Time.deltaTime)); 
     }
+
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Enemy"))
+        {
+            other.gameObject.SetActive(false);
+            Destroy(gameObject);
+        }
+    }
 }

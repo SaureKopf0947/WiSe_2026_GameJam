@@ -1,4 +1,5 @@
 using Player_Scripts;
+using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -12,6 +13,9 @@ namespace Shooting
         public int currentAmmo = 0;
         private PlayerDIe _playerDIe;
         public PlayerStateMachin stateMachine;
+        private bool _isLastArrowTimeTicking = false;
+        private float _lastArrowEndTime = 0f;
+        private bool _outcomeChecked = false;
         
         public S_GameController gameController;
 
@@ -25,6 +29,7 @@ namespace Shooting
         
         private void Update()
         {
+            CheckLastArrow();
             if (stateMachine._playerState == PlayerStateMachin.PlayerState.Aiming)
             {
 
@@ -36,13 +41,30 @@ namespace Shooting
                     currentAmmo--;
 
                 }
+            }
+            
+        } 
+        void CheckLastArrow()
+        {
+            if (currentAmmo <= 0 && !_isLastArrowTimeTicking)
+            {
+                _isLastArrowTimeTicking = true;
+                _lastArrowEndTime = Time.time + 1.6f;
 
-                if (currentAmmo <= 0)
-                {
-                    gameController.currentState = S_GameController.GameState.Death;
+                
+            }
+            if (_isLastArrowTimeTicking && !_outcomeChecked && Time.time > _lastArrowEndTime)
+            {
+                _outcomeChecked = true;
+                
+                if (GameObject.FindGameObjectsWithTag("Enemy").Length > 0) 
+                { 
+                    gameController.currentState = S_GameController.GameState.Death; 
                     _playerDIe.Die();
                 }
             }
-        }      
+
+            
+        }
     }
 }

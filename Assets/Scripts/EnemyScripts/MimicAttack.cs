@@ -24,10 +24,12 @@ public class MimicAttack : MonoBehaviour
         warningMesh = GetComponent<MeshRenderer>();
         _originalColor = GetComponent<MeshRenderer>().material.color;
         _enemyState = GetComponent<EnemyStateMachine>();
+        
     }
 
     private void Update()
     {
+        target = GameObject.FindGameObjectWithTag("Player").transform;
         if ((_enemyState.enemyState == EnemyStateMachine.EnemyState.Attacking) && !isTelegraphing && !hasAttacked)
         {
             isTelegraphing = true; 
