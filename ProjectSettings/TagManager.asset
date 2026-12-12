@@ -6,6 +6,7 @@ TagManager:
   tags:
   - MainMenu_Controller
   - Player_SpawnArea
+  - Enemy
   layers:
   - Default
   - TransparentFX
