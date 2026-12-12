@@ -62,6 +62,7 @@ public class S_GameController : MonoBehaviour
             mimicChase.target = spawnedPlayer.transform;
         }
         spawnedPlayer.GetComponent<Shooting.Shooting>().gameController = this;
+        spawnedPlayer.GetComponent<Player_Controller>().gameController = this;
         cmPlayer.Follow = spawnedPlayer.transform;
         currentState = GameState.Play;
     }

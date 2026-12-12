@@ -55,6 +55,7 @@ public class MimicAttack : MonoBehaviour
             {
                 _enemyState.enemyState = EnemyStateMachine.EnemyState.Chasing;
                 Debug.Log("Chasing");
+                hasAttacked = false;
             }
             else
             {

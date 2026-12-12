@@ -11,13 +11,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bfe3c1b0-ef04-4b88-8697-f6cd22f41428" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/MimicAttack.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/MimicAttack.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.GameJame_WiSe/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.GameJame_WiSe/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/== Player ==.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/== Player ==.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Game_Scene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Game_Scene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/MimicChase.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/MimicChase.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/MimicAttack.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/MimicAttack.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/GameController/S_GameController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/GameController/S_GameController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player_Scripts/Player_Controller.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player_Scripts/Player_Controller.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,61 +44,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="4.160521200642802E-45" />
-      <entry key="MS500" value="1.3460563357178603E-9" />
-      <entry key="S2" value="0.008042757292705514" />
-      <entry key="S5" value="0.21286362013304844" />
-      <entry key="S10" value="0.6568614721218258" />
-      <entry key="S30" value="2.120955669699124" />
-      <entry key="S60" value="4.167516769242199" />
-      <entry key="M2" value="6.9070590446711035" />
-      <entry key="M5" value="11.392030280897705" />
-      <entry key="M10" value="20.703646033578956" />
-      <entry key="M15" value="31.143917482305394" />
-      <entry key="M30" value="63.27236304470329" />
-      <entry key="H1" value="130.8973420923852" />
-      <entry key="H2" value="267.66353758021586" />
-      <entry key="H4" value="474.6716601310675" />
-      <entry key="D1" value="895.8176184426885" />
-      <entry key="W1" value="1014.3279416308214" />
+      <entry key="MS100" value="1.000000000000897" />
+      <entry key="MS500" value="1.003895434575594" />
+      <entry key="S2" value="1.2498267732476132" />
+      <entry key="S5" value="1.5741899561670847" />
+      <entry key="S10" value="1.7577532290923492" />
+      <entry key="S30" value="1.9123327939447146" />
+      <entry key="S60" value="2.02970278883773" />
+      <entry key="M2" value="3.20749394381771" />
+      <entry key="M5" value="11.138401012092638" />
+      <entry key="M10" value="23.932007364055035" />
+      <entry key="M15" value="35.49518525070374" />
+      <entry key="M30" value="68.5433620812699" />
+      <entry key="H1" value="135.85881970744336" />
+      <entry key="H2" value="272.207887848009" />
+      <entry key="H4" value="482.8632126418187" />
+      <entry key="D1" value="923.688176375325" />
+      <entry key="W1" value="1049.8482450721815" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000001066953028" />
-      <entry key="MS500" value="1.040330077826618" />
-      <entry key="S2" value="1.4481333497847146" />
-      <entry key="S5" value="1.7253802130693998" />
-      <entry key="S10" value="1.8553291842180921" />
-      <entry key="S30" value="2.2678276516129436" />
-      <entry key="S60" value="2.9964506117361425" />
-      <entry key="M2" value="3.9193258601170435" />
-      <entry key="M5" value="5.496286654420516" />
-      <entry key="M10" value="8.408014531927838" />
-      <entry key="M15" value="11.235258406272795" />
-      <entry key="M30" value="19.21570338611217" />
-      <entry key="H1" value="34.23057643019091" />
-      <entry key="H2" value="61.47376818985183" />
-      <entry key="H4" value="100.69090264320505" />
-      <entry key="D1" value="178.43967344909046" />
-      <entry key="W1" value="200.05632407365303" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.6004398934625938E-216" />
+      <entry key="S2" value="1.12517199850472E-54" />
+      <entry key="S5" value="2.744005844430591E-22" />
+      <entry key="S10" value="1.9576701520797354E-11" />
+      <entry key="S30" value="4.801984875873489E-4" />
+      <entry key="S60" value="0.05446676872196314" />
+      <entry key="M2" value="0.8270084877151387" />
+      <entry key="M5" value="5.31490345677947" />
+      <entry key="M10" value="11.407194611023915" />
+      <entry key="M15" value="15.96101089218125" />
+      <entry key="M30" value="26.351911692332536" />
+      <entry key="H1" value="43.04326401098907" />
+      <entry key="H2" value="71.54004016520138" />
+      <entry key="H4" value="112.31865829237017" />
+      <entry key="D1" value="194.5748864427461" />
+      <entry key="W1" value="217.757810415871" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.9150016060565453E-7" />
-      <entry key="MS500" value="0.05054184579694978" />
-      <entry key="S2" value="0.6643666241355388" />
-      <entry key="S5" value="1.441564571008521" />
-      <entry key="S10" value="2.2013990604496296" />
-      <entry key="S30" value="4.247123196759023" />
-      <entry key="S60" value="7.069293534144503" />
-      <entry key="M2" value="10.762070228324333" />
-      <entry key="M5" value="16.84918130031917" />
-      <entry key="M10" value="29.078417973740017" />
-      <entry key="M15" value="42.34777027075377" />
-      <entry key="M30" value="82.45909882691805" />
-      <entry key="H1" value="165.1002861268234" />
-      <entry key="H2" value="329.11003665281174" />
-      <entry key="H4" value="575.3384233147242" />
-      <entry key="D1" value="1074.2496346915027" />
-      <entry key="W1" value="1214.3830246572272" />
+      <entry key="MS100" value="5.678164947357438E-8" />
+      <entry key="MS500" value="0.035778903958631106" />
+      <entry key="S2" value="0.5572009507280598" />
+      <entry key="S5" value="1.1487306305629565" />
+      <entry key="S10" value="1.5039426803166387" />
+      <entry key="S30" value="1.816618059760823" />
+      <entry key="S60" value="2.0330565439908015" />
+      <entry key="M2" value="3.997648158594109" />
+      <entry key="M5" value="16.408551610001076" />
+      <entry key="M10" value="35.293806417894366" />
+      <entry key="M15" value="51.41340019760179" />
+      <entry key="M30" value="94.8582793768977" />
+      <entry key="H1" value="178.86970509671224" />
+      <entry key="H2" value="343.7181177136221" />
+      <entry key="H4" value="595.1562445974183" />
+      <entry key="D1" value="1118.2549876167993" />
+      <entry key="W1" value="1267.6047452900034" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -113,23 +110,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "SAASMU",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Unity.exe" />

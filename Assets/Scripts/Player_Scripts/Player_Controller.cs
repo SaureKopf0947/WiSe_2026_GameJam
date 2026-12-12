@@ -5,16 +5,27 @@ using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Utilities;
 using UnityEngine.UI;
 using System.Collections;
+using Player_Scripts;
 
 public class Player_Controller : MonoBehaviour
 {
     [Header("Movement")]                            //Move Variablen
     public float moveSpeed = 5f;
-    
-    public CharacterController characterController;
     public PlayerInput playerInput;
     public float rotateSpeed = 0f;
+    
+    [Header("Controller/Machine")]
+    public CharacterController characterController;
     public PlayerStateMachin stateMachine;
+    public S_GameController gameController;
+    
+    [Header("Dash")]                    // Dash Variablen 
+    private Vector3 dashDirection;
+    public float dashCooldown = 0.8f;
+    public float dashForce = 20f;
+    public bool canDash = true;
+    public bool isDashing = false;
+    public float dashTime = 0.2f;
     
     void Start()
     {
@@ -54,13 +65,7 @@ public class Player_Controller : MonoBehaviour
         }
     }
     
-    [Header("Dash")]                    // Dash Variablen 
-    private Vector3 dashDirection;
-    public float dashCooldown = 0.8f;
-    public float dashForce = 20f;
-    public bool canDash = true;
-    public bool isDashing = false;
-    public float dashTime = 0.2f;
+    
 
     IEnumerator DashRoutine()                   //Coroutine für dash timers
     {
@@ -92,7 +97,15 @@ public class Player_Controller : MonoBehaviour
         
         }     
     }
-        
+
+    void OnControllerColliderHit(ControllerColliderHit hit)
+    {
+        if (hit.gameObject.CompareTag("Enemy"))
+        {
+            GetComponentInChildren<PlayerDIe>().Die();
+            gameController.currentState = S_GameController.GameState.Death;
+        }
+    }
 }
     
     
