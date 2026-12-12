@@ -1216,7 +1216,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3, y: 1.5, z: 3}
+  m_Size: {x: 4, y: 1.5, z: 4}
   m_Center: {x: 0, y: 0, z: 0.010296602}
 --- !u!1 &175337055
 GameObject:
@@ -3723,6 +3723,7 @@ MonoBehaviour:
   telegraphEndTime: 0.5
   telegraphColor: {r: 1, g: 0, b: 0, a: 0}
   gameController: {fileID: 635027223}
+  isVulnerable: 0
 --- !u!114 &404847166
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4591,6 +4592,7 @@ MonoBehaviour:
   telegraphEndTime: 0.5
   telegraphColor: {r: 1, g: 0, b: 0, a: 0}
   gameController: {fileID: 635027223}
+  isVulnerable: 0
 --- !u!195 &474481322
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -5050,6 +5052,7 @@ MonoBehaviour:
   telegraphEndTime: 0.5
   telegraphColor: {r: 1, g: 0, b: 0, a: 0}
   gameController: {fileID: 635027223}
+  isVulnerable: 0
 --- !u!114 &522144907
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7805,7 +7808,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3, y: 1.5, z: 3}
+  m_Size: {x: 4, y: 1.5, z: 4}
   m_Center: {x: 0, y: 0, z: 0.010296602}
 --- !u!1 &836136523 stripped
 GameObject:
@@ -12251,6 +12254,7 @@ MonoBehaviour:
   telegraphEndTime: 0.5
   telegraphColor: {r: 1, g: 0, b: 0, a: 0}
   gameController: {fileID: 635027223}
+  isVulnerable: 0
 --- !u!65 &1323478607
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12660,7 +12664,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3, y: 1.5, z: 3}
+  m_Size: {x: 4, y: 1.5, z: 4}
   m_Center: {x: 2.1825657e-18, y: 0, z: 0.010296602}
 --- !u!1 &1366588176 stripped
 GameObject:
@@ -13319,6 +13323,7 @@ MonoBehaviour:
   telegraphEndTime: 0.5
   telegraphColor: {r: 1, g: 0, b: 0, a: 0}
   gameController: {fileID: 635027223}
+  isVulnerable: 0
 --- !u!114 &1468941709
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14832,7 +14837,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3, y: 1.5, z: 3}
+  m_Size: {x: 4, y: 1.5, z: 4}
   m_Center: {x: 0, y: 0, z: 0.010296602}
 --- !u!1 &1688056671 stripped
 GameObject:
@@ -15018,7 +15023,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3, y: 1.5, z: 3}
+  m_Size: {x: 4, y: 1.5, z: 4}
   m_Center: {x: 0, y: 0, z: 0.010296602}
 --- !u!114 &1716601515
 MonoBehaviour:
@@ -16152,30 +16157,30 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1437985612492901445, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
       insertIndex: -1
       addedObject: {fileID: 836136527}
-    - targetCorrespondingSourceObject: {fileID: 6581626365864572381, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 652587598}
     - targetCorrespondingSourceObject: {fileID: -3483131365585629591, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1108729844}
-    - targetCorrespondingSourceObject: {fileID: -2652440301490616011, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
+    - targetCorrespondingSourceObject: {fileID: 6581626365864572381, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 770878409}
+      addedObject: {fileID: 652587598}
     - targetCorrespondingSourceObject: {fileID: 485357442119718862, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
       insertIndex: -1
       addedObject: {fileID: 469857445}
-    - targetCorrespondingSourceObject: {fileID: -2364664622708956738, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
+    - targetCorrespondingSourceObject: {fileID: -2652440301490616011, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 559458717}
+      addedObject: {fileID: 770878409}
     - targetCorrespondingSourceObject: {fileID: 1182445290445945757, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1346890230}
-    - targetCorrespondingSourceObject: {fileID: -2152487673337503677, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
+    - targetCorrespondingSourceObject: {fileID: -2364664622708956738, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1068621422}
+      addedObject: {fileID: 559458717}
     - targetCorrespondingSourceObject: {fileID: -154702730260870268, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1468878130}
+    - targetCorrespondingSourceObject: {fileID: -2152487673337503677, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1068621422}
     - targetCorrespondingSourceObject: {fileID: 3616544617843215068, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
       insertIndex: -1
       addedObject: {fileID: 830999771}
@@ -17334,7 +17339,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3, y: 1.5, z: 3}
+  m_Size: {x: 4, y: 1.5, z: 4}
   m_Center: {x: 0, y: 0, z: 0.010296602}
 --- !u!1 &1811071459 stripped
 GameObject:
@@ -18144,6 +18149,7 @@ MonoBehaviour:
   telegraphEndTime: 0.5
   telegraphColor: {r: 1, g: 0, b: 0, a: 0}
   gameController: {fileID: 635027223}
+  isVulnerable: 0
 --- !u!114 &1864092741
 MonoBehaviour:
   m_ObjectHideFlags: 0

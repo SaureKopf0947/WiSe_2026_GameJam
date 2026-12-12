@@ -1,13 +1,14 @@
 using System;
 using UnityEngine;
 using Player_Scripts;
+using UnityEngine.Rendering;
 
 public class MimicAttack : MonoBehaviour
 {
     public float telegraphDuration = 0.8f;
     public bool isTelegraphing = false;
     public MeshRenderer warningMesh;
-    public float attackRange = 2f;
+    public float attackRange = 4f;
     public Transform target;
     public afterAttack whatHappenes;
     private EnemyStateMachine _enemyState;
@@ -17,6 +18,7 @@ public class MimicAttack : MonoBehaviour
     private Color _originalColor;
     private PlayerDIe killPlayer;
     public S_GameController gameController;
+    public bool isVulnerable;
 
     //REINSTE PSYCHOSE DIESER SCHEISS CODE, ICH HASSE ALLES BITTE HILF MIR ICH KANN NICHT MEHR
     private void Start()
@@ -41,6 +43,7 @@ public class MimicAttack : MonoBehaviour
         {
             isTelegraphing = false;
             warningMesh.material.color = _originalColor;
+            isVulnerable = true;
             hasAttacked = true;
             Debug.Log("Telegraphing");
             if (target != null)

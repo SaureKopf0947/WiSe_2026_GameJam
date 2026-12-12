@@ -1,9 +1,11 @@
+using Unity.Cinemachine;
 using UnityEngine;
 
 public class Pfeil : MonoBehaviour
 {
     public float arrowSpeed = 0f;
     public float lifeTime = 0f;
+    private MimicAttack _mimicAttack;
 
     void Start()
     {
@@ -18,7 +20,11 @@ public class Pfeil : MonoBehaviour
     {
         if (other.CompareTag("Enemy"))
         {
-            other.gameObject.SetActive(false);
+            other.GetComponent<MimicAttack>();
+            if (_mimicAttack.isVulnerable)
+            {
+                other.gameObject.SetActive(false);
+            }
             Destroy(gameObject);
         }
     }
