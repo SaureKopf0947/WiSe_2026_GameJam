@@ -21,8 +21,8 @@ public class MimicAttack : MonoBehaviour
     //REINSTE PSYCHOSE DIESER SCHEISS CODE, ICH HASSE ALLES BITTE HILF MIR ICH KANN NICHT MEHR
     private void Start()
     {
-        _originalColor = GetComponent<MeshRenderer>().material.color;
         warningMesh = GetComponent<MeshRenderer>();
+        _originalColor = GetComponent<MeshRenderer>().material.color;
         _enemyState = GetComponent<EnemyStateMachine>();
     }
 
@@ -30,7 +30,7 @@ public class MimicAttack : MonoBehaviour
     {
         if ((_enemyState.enemyState == EnemyStateMachine.EnemyState.Attacking) && !isTelegraphing && !hasAttacked)
         {
-            isTelegraphing = true;
+            isTelegraphing = true; 
             telegraphEndTime = Time.time + telegraphDuration;
             warningMesh.material.color = telegraphColor;
         }
@@ -39,8 +39,8 @@ public class MimicAttack : MonoBehaviour
         {
             isTelegraphing = false;
             warningMesh.material.color = _originalColor;
-            Debug.Log("Telegraphing");
             hasAttacked = true;
+            Debug.Log("Telegraphing");
             if (target != null)
             {
                 if (Vector3.Distance(transform.position, target.position) <= attackRange)
@@ -51,10 +51,12 @@ public class MimicAttack : MonoBehaviour
 
             }
 
+            
+            
             if (whatHappenes == afterAttack.Chase)
-            {
-                _enemyState.enemyState = EnemyStateMachine.EnemyState.Chasing;
-                Debug.Log("Chasing");
+            { 
+                _enemyState.enemyState = EnemyStateMachine.EnemyState.Chasing; 
+                Debug.Log("Chasing"); 
                 hasAttacked = false;
             }
             else
@@ -65,7 +67,6 @@ public class MimicAttack : MonoBehaviour
     }
     
     //CODE BIS JETZT ABER SEHR GEIL AUFGEBAUT MACHT DUMM SPAß UND ICH LERNE SAU VIEL DAUMEN HOCH
-
     public enum afterAttack
     {
         Chase,

@@ -4,15 +4,18 @@ using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.AI;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 
 public class MimicFlee : MonoBehaviour
 {
-    public List<Transform> fleeWayPoints =  new List<Transform>();
+    public List<Transform> fleeWayPoints = new List<Transform>();
     private int wayPointIndex = 0;
     public NavMeshAgent enemyAgent;
-    private EnemyStateMachine  _enemyStateMachine;
+    private EnemyStateMachine _enemyStateMachine;
     private Vector3 _startPosition;
     private MimicAttack mimicAttack;
+    private bool _isAtFleeEnd;
+    private EnemyStateMachine.EnemyState? _lastState;
     void Start()
     {
         enemyAgent = GetComponent<NavMeshAgent>();
@@ -20,36 +23,52 @@ public class MimicFlee : MonoBehaviour
         _startPosition = transform.position;
         mimicAttack = GetComponent<MimicAttack>();
     }
-    void checkWayPoints()
-    {
-        if (fleeWayPoints.Count > 0f  && fleeWayPoints[wayPointIndex] != null  )
-        {
-            enemyAgent.SetDestination(fleeWayPoints[wayPointIndex].position);
-            if (!enemyAgent.pathPending && enemyAgent.remainingDistance <= enemyAgent.stoppingDistance + 0.1f)
-            {
-                wayPointIndex++;
-                if (wayPointIndex == fleeWayPoints.Count)
-                {
-                    wayPointIndex = 0;
-                    _enemyStateMachine.enemyState = EnemyStateMachine.EnemyState.Hidden;
-                }
-            }
-        }
-    }
 
     void Update()
     {
-        if (_enemyStateMachine.enemyState == EnemyStateMachine.EnemyState.Fleeing)
+        var state = _enemyStateMachine.enemyState;
+        bool stateChanged = state != _lastState;
+        _lastState = state;
+        // In Hidden bleibt er einfach stehen und wartet 
+        if (state != EnemyStateMachine.EnemyState.Fleeing) return;
+        // Flucht beginnt und die Richtung wird gewählt 
+        if (stateChanged)
         {
-            enemyAgent.isStopped = false;
-            checkWayPoints();
+            if (_isAtFleeEnd)
+            {
+                MoveTo(_startPosition);
+            }
+            else
+            {
+                wayPointIndex = 0;
+                MoveTo(fleeWayPoints[wayPointIndex].position);
+            }
+            return;
         }
 
-        if (_enemyStateMachine.enemyState == EnemyStateMachine.EnemyState.Hidden)
+        if (!HasArrived()) return;
+        if (!_isAtFleeEnd && wayPointIndex < fleeWayPoints.Count - 1)
         {
-            enemyAgent.SetDestination(_startPosition);
-            enemyAgent.isStopped = false;
+            wayPointIndex++;
+            MoveTo(fleeWayPoints[wayPointIndex].position);
         }
-        
+        else
+        {
+            _isAtFleeEnd = !_isAtFleeEnd;
+            enemyAgent.isStopped = true;
+            mimicAttack.hasAttacked = false;
+            _enemyStateMachine.enemyState = EnemyStateMachine.EnemyState.Hidden;
+        }
+    }
+
+    void MoveTo(Vector3 targetPosition)
+    {
+        enemyAgent.isStopped = false;
+        enemyAgent.SetDestination(targetPosition);
+    }
+
+    bool HasArrived()
+    {
+        return !enemyAgent.pathPending && enemyAgent.remainingDistance <= enemyAgent.stoppingDistance + 0.1f;
     }
 }
