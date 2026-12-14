@@ -20,7 +20,7 @@ public class Pfeil : MonoBehaviour
     {
         if (other.CompareTag("Enemy"))
         {
-            other.GetComponent<MimicAttack>();
+            _mimicAttack = other.GetComponent<MimicAttack>();
             if (_mimicAttack.isVulnerable)
             {
                 other.gameObject.SetActive(false);
