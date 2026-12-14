@@ -69,7 +69,10 @@ public class S_GameController : MonoBehaviour
 
     void PlayState()
     {
-        
+        if (GameObject.FindGameObjectsWithTag("Enemy").Length <= 0)
+        {
+            currentState = GameState.Win;
+        }
     }
 
     void WinState()

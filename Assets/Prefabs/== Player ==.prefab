@@ -263,7 +263,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Shooting
   pfeil: {fileID: 3311814130250100970, guid: 97a96309836ae534b99acdf58c734bfa, type: 3}
   firePoint: {fileID: 2006803627247832172}
-  maxAmmo: 6
+  maxAmmo: 8
   currentAmmo: 0
   stateMachine: {fileID: 0}
   gameController: {fileID: 0}
