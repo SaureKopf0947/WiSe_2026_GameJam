@@ -60,7 +60,6 @@ namespace Shooting
                 if (GameObject.FindGameObjectsWithTag("Enemy").Length > 0) 
                 { 
                     gameController.currentState = S_GameController.GameState.Death; 
-                    _playerDIe.Die();
                 }
             }
 

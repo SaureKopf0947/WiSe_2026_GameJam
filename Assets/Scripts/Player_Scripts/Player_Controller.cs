@@ -102,16 +102,16 @@ public class Player_Controller : MonoBehaviour
                 Debug.Log(dashDirection);
             
                 StartCoroutine(DashRoutine());
+                CustomEvent.Trigger(gameObject, "Dash_Sound");
             }
         
-        }     
+        }  
     }
 
     void OnControllerColliderHit(ControllerColliderHit hit)
     {
         if (hit.gameObject.CompareTag("Enemy"))
         {
-            GetComponentInChildren<PlayerDIe>().Die();
             gameController.currentState = S_GameController.GameState.Death;
         }
     }
