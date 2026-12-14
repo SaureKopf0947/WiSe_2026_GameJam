@@ -16,6 +16,8 @@ namespace Shooting
         private bool _isLastArrowTimeTicking = false;
         private float _lastArrowEndTime = 0f;
         private bool _outcomeChecked = false;
+        public float reloadTime = 1f;
+        private float _nextShotTime = 0f;
         
         public S_GameController gameController;
 
@@ -35,11 +37,11 @@ namespace Shooting
 
 
                 if (Mouse.current == null) return;
-                if (Mouse.current.leftButton.wasPressedThisFrame && (currentAmmo > 0))
+                if (Mouse.current.leftButton.wasPressedThisFrame && (currentAmmo > 0) && Time.time > _nextShotTime)
                 {
                     Instantiate(pfeil, firePoint.position, firePoint.rotation);
                     currentAmmo--;
-
+                    _nextShotTime = Time.time + reloadTime;
                 }
             }
             
@@ -50,8 +52,6 @@ namespace Shooting
             {
                 _isLastArrowTimeTicking = true;
                 _lastArrowEndTime = Time.time + 1.6f;
-
-                
             }
             if (_isLastArrowTimeTicking && !_outcomeChecked && Time.time > _lastArrowEndTime)
             {
