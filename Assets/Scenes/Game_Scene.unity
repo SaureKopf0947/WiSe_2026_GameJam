@@ -5959,6 +5959,18 @@ MonoBehaviour:
   enemyAgent: {fileID: 0}
   target: {fileID: 0}
   gameController: {fileID: 635027223}
+--- !u!114 &545915078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 545915068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0fe16163eac1d04b8938f7240a7c6a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyDie
 --- !u!1 &548621813 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8446315560117948724, guid: 5cceb1fa1afb4f64c9a482125a40d859, type: 3}
@@ -21328,6 +21340,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1c5603c22135347abb0f24de6c35113e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 545915076}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1c5603c22135347abb0f24de6c35113e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 545915078}
   m_SourcePrefab: {fileID: 100100000, guid: 1c5603c22135347abb0f24de6c35113e, type: 3}
 --- !u!1 &2062407165 stripped
 GameObject:

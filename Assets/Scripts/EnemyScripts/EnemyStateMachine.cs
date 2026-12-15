@@ -8,6 +8,7 @@ public class EnemyStateMachine : MonoBehaviour
         Attacking,
         Fleeing,
         Hidden,
-        Chasing
+        Chasing,
+        Death
     }
 }
