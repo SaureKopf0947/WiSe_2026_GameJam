@@ -20,12 +20,14 @@ namespace Shooting
         public float reloadTime = 1f;
         private float _nextShotTime = 0f;
         public S_GameController gameController;
+        private Animator _anim;
 
         private void Start()
         {
             currentAmmo = maxAmmo;
             _playerDIe = GetComponent<PlayerDIe>();
             stateMachine = GetComponent<PlayerStateMachin>();
+            _anim = GetComponentInChildren<Animator>();
         }
         
         
@@ -41,10 +43,11 @@ namespace Shooting
                 if (Mouse.current.leftButton.wasPressedThisFrame && (currentAmmo > 0) && Time.time > _nextShotTime)
                 {
                     Instantiate(pfeil, firePoint.position, firePoint.rotation);
+                    _anim.SetTrigger("Shooting");
                     currentAmmo--;
                     CustomEvent.Trigger(gameObject, "Shoot_Sound");
                     _nextShotTime = Time.time + reloadTime;
-                    
+                    _anim.SetTrigger("Reload");
                 }
             }
             
@@ -64,7 +67,8 @@ namespace Shooting
                 
                 if (GameObject.FindGameObjectsWithTag("Enemy").Length > 0) 
                 { 
-                    gameController.currentState = S_GameController.GameState.Death; 
+                    GetComponentInChildren<PlayerDIe>().Die();
+                    gameController.currentState = S_GameController.GameState.Death;
                 }
             }
 

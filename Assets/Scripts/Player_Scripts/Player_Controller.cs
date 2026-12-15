@@ -29,11 +29,15 @@ public class Player_Controller : MonoBehaviour
     public bool isDashing = false;
     public float dashTime = 0.2f;
     
+    [Header("Animation")]
+    private Animator _anim;
+    
     void Start()
     {
         characterController = GetComponent<CharacterController>();  
         playerInput = GetComponent<PlayerInput>();
         stateMachine = GetComponent<PlayerStateMachin>();
+        _anim = GetComponentInChildren<Animator>();
     }
 
     void Update() //Frägt alles ab type shiiii
@@ -56,6 +60,7 @@ public class Player_Controller : MonoBehaviour
 
             Vector2 moveInput = playerInput.actions.FindAction("Move").ReadValue<Vector2>();
             Vector3 moveDirection = Vector3.ClampMagnitude(new(moveInput.x, 0f, moveInput.y), 1f);
+            _anim.SetFloat("Speed", moveInput.magnitude);
 
             if (characterController.isGrounded) // Ground check      true = grounded
             {
@@ -80,10 +85,12 @@ public class Player_Controller : MonoBehaviour
     IEnumerator DashRoutine()                   //Coroutine für dash timers
     {
         isDashing = true;
+        _anim.SetBool("isDashing", true);
         canDash = false;
         
         yield return new WaitForSeconds(dashTime);
         isDashing = false;
+        _anim.SetBool("isDashing", false);
         
         yield return new WaitForSeconds(dashCooldown);
         canDash = true;

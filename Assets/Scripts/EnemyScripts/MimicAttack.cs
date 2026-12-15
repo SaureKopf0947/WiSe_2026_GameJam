@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using Player_Scripts;
+using Unity.Cinemachine;
 using UnityEngine.AI;
 using UnityEngine.Rendering;
 
@@ -80,7 +81,6 @@ public class MimicAttack : MonoBehaviour
                 { 
                     target.GetComponentInChildren<PlayerDIe>().Die(); 
                     gameController.currentState = S_GameController.GameState.Death;
-                    
                 } 
                 if (whatHappenes == afterAttack.Chase) 
                 { 
