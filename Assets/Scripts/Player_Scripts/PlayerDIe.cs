@@ -8,7 +8,7 @@ namespace Player_Scripts
     {
         public void Die()
         {
-            gameObject.SetActive(false);
+            
         }
     }
 }

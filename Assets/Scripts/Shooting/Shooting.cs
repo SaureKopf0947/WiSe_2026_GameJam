@@ -1,5 +1,6 @@
 using Player_Scripts;
 using Unity.Cinemachine;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -29,16 +30,18 @@ namespace Shooting
         
         private void Update()
         {
+            if (gameController.currentState != S_GameController.GameState.Play)
+                return;
+            
             CheckLastArrow();
             if (stateMachine._playerState == PlayerStateMachin.PlayerState.Aiming)
             {
-
-
                 if (Mouse.current == null) return;
                 if (Mouse.current.leftButton.wasPressedThisFrame && (currentAmmo > 0))
                 {
                     Instantiate(pfeil, firePoint.position, firePoint.rotation);
                     currentAmmo--;
+                    CustomEvent.Trigger(gameObject, "Shoot_Sound");
 
                 }
             }

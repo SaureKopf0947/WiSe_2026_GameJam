@@ -1,5 +1,8 @@
 using Unity.Cinemachine;
+using Unity.VisualScripting;
 using UnityEngine;
+using System.Collections;
+using UnityEngine.InputSystem;
 
 public class S_GameController : MonoBehaviour
 {
@@ -16,6 +19,7 @@ public class S_GameController : MonoBehaviour
     public Transform playerSpawnArea;
     public GameObject spawnedPlayer;
     public CinemachineCamera cmPlayer;
+    private bool _deathSequenceStarted = false;
 
     
     
@@ -63,6 +67,7 @@ public class S_GameController : MonoBehaviour
         }
         spawnedPlayer.GetComponent<Shooting.Shooting>().gameController = this;
         spawnedPlayer.GetComponent<Player_Controller>().gameController = this;
+        spawnedPlayer.GetComponent<PlayerLook>().gameController = this;
         cmPlayer.Follow = spawnedPlayer.transform;
         currentState = GameState.Play;
     }
@@ -82,6 +87,21 @@ public class S_GameController : MonoBehaviour
 
     void DeathState()
     {
+        if (_deathSequenceStarted) return;
+
+        _deathSequenceStarted = true;
+        
+        CharacterController controller = spawnedPlayer.GetComponent<CharacterController>();
+        controller.enabled = false;
+        
+        CustomEvent.Trigger(spawnedPlayer, "Death_Sound");
+        
+        StartCoroutine(DeathSequence());
+    }
+    
+    IEnumerator DeathSequence()
+    {
+        yield return new WaitForSecondsRealtime(2f);
         UnityEngine.SceneManagement.SceneManager.LoadScene("Death");
     }
 }
