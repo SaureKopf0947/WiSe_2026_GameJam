@@ -52,10 +52,8 @@ public class MimicAttack : MonoBehaviour
                 {
                     target.GetComponentInChildren<PlayerDIe>().Die();
                     gameController.currentState = S_GameController.GameState.Death;
-                }
-
+                }   
             }
-
             
             
             if (whatHappenes == afterAttack.Chase)
