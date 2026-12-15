@@ -294,7 +294,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66c176cc9d3253d4d86fead85e0c3884, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shooting
-  pfeil: {fileID: 0}
+  pfeil: {fileID: 6048938627977334430, guid: 97a96309836ae534b99acdf58c734bfa, type: 3}
   firePoint: {fileID: 7316668694629669185}
   maxAmmo: 8
   currentAmmo: 0
