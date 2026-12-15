@@ -66,7 +66,7 @@ public class Player_Controller : MonoBehaviour
                 //                                  Gravity
             }
 
-            if (moveInput.x != 0 || moveInput.y != 0)
+            if (characterController.enabled && (moveInput.x != 0 || moveInput.y != 0))
             {
                 Quaternion lookRotation = Quaternion.LookRotation(moveDirection);
                 transform.rotation = Quaternion.Slerp(transform.rotation, lookRotation, rotateSpeed * Time.deltaTime);

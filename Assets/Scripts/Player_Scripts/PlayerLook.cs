@@ -8,6 +8,7 @@ public class PlayerLook : MonoBehaviour
     public Camera playerCamera;
     public float rotateSpeed;
     public PlayerStateMachin stateMachine;
+    public S_GameController gameController;
 
     void Start()
     {
@@ -15,6 +16,9 @@ public class PlayerLook : MonoBehaviour
     }
     private void Update()
     {
+        if (gameController.currentState != S_GameController.GameState.Play)
+            return;
+        
         if (stateMachine._playerState == PlayerStateMachin.PlayerState.Aiming)
         {
             if (Mouse.current == null) return;
