@@ -1,31 +1,44 @@
 using System;
 using UnityEngine;
 using Player_Scripts;
+using UnityEngine.AI;
 using UnityEngine.Rendering;
 
 public class MimicAttack : MonoBehaviour
 {
+    [Header("Warning")]
     public float telegraphDuration = 0.8f;
     public bool isTelegraphing = false;
-    public MeshRenderer warningMesh;
+    public float telegraphEndTime = 0.5f; 
+    public Color telegraphColor;
+    
+    [Header("Attacking")]
     public float attackRange = 4f;
+    public bool hasAttacked = false;
     public Transform target;
+    private PlayerDIe killPlayer;
+    private bool _isLeaping = false;
+    private float _endLeap = 0f;
+    private float _leapTime = 0.8f;
+    public float leapTempo = 3f;
+    private Vector3 _leapDirection;
+    
+    [Header("EnemyState")]
     public afterAttack whatHappenes;
     private EnemyStateMachine _enemyState;
-    public bool hasAttacked = false;
-    public float telegraphEndTime = 0.5f;
-    public Color telegraphColor;
-    private Color _originalColor;
-    private PlayerDIe killPlayer;
-    public S_GameController gameController;
     public bool isVulnerable;
+    public S_GameController gameController;
+    private NavMeshAgent _navMeshAgent;
+    
+    [Header("Animation")]
+    public Animator animator;
 
     //REINSTE PSYCHOSE DIESER SCHEISS CODE, ICH HASSE ALLES BITTE HILF MIR ICH KANN NICHT MEHR
     private void Start()
     {
-        warningMesh = GetComponentInChildren<MeshRenderer>();
-        _originalColor = GetComponentInChildren<MeshRenderer>().material.color;
         _enemyState = GetComponent<EnemyStateMachine>();
+        animator = GetComponent<Animator>();
+        _navMeshAgent = GetComponent<NavMeshAgent>();
         
     }
 
@@ -35,38 +48,54 @@ public class MimicAttack : MonoBehaviour
         if ((_enemyState.enemyState == EnemyStateMachine.EnemyState.Attacking) && !isTelegraphing && !hasAttacked)
         {
             isTelegraphing = true; 
+            
             telegraphEndTime = Time.time + telegraphDuration;
-            warningMesh.material.color = telegraphColor;
-        }
+        }   
 
         if (isTelegraphing && (Time.time > telegraphEndTime))
         {
             isTelegraphing = false;
-            warningMesh.material.color = _originalColor;
             isVulnerable = true;
             hasAttacked = true;
             Debug.Log("Telegraphing");
             if (target != null)
-            {
-                if (Vector3.Distance(transform.position, target.position) <= attackRange)
-                {
-                    target.GetComponentInChildren<PlayerDIe>().Die();
-                    gameController.currentState = S_GameController.GameState.Death;
-                }   
+            {  
+                animator.SetTrigger("Attack");
+                _isLeaping = true;
+                _endLeap = Time.time + _leapTime;
+                _leapDirection = (target.position - transform.position).normalized;
             }
-            
-            
-            if (whatHappenes == afterAttack.Chase)
-            { 
-                _enemyState.enemyState = EnemyStateMachine.EnemyState.Chasing; 
-                Debug.Log("Chasing"); 
-                hasAttacked = false;
-            }
-            else
-            {
-                _enemyState.enemyState = EnemyStateMachine.EnemyState.Fleeing;
-            }
+        } 
+        if (_isLeaping && Time.time < _endLeap)
+        {
+            _navMeshAgent.isStopped = true; 
+            _navMeshAgent.Move(_leapDirection * leapTempo * Time.deltaTime);
         }
+        if (_isLeaping && Time.time >= _endLeap) 
+        { 
+            _isLeaping = false; 
+            if (target != null) 
+            { 
+                if (Vector3.Distance(transform.position, target.position) <= attackRange) 
+                { 
+                    target.GetComponentInChildren<PlayerDIe>().Die(); 
+                    gameController.currentState = S_GameController.GameState.Death;
+                    
+                } 
+                if (whatHappenes == afterAttack.Chase) 
+                { 
+                    _enemyState.enemyState = EnemyStateMachine.EnemyState.Chasing; 
+                    animator.SetTrigger("Chase"); 
+                    Debug.Log("Chasing"); 
+                    hasAttacked = false;
+                }
+                else 
+                { 
+                    _enemyState.enemyState = EnemyStateMachine.EnemyState.Fleeing;
+                }
+            }
+        } 
+        
     }
     
     //CODE BIS JETZT ABER SEHR GEIL AUFGEBAUT MACHT DUMM SPAß UND ICH LERNE SAU VIEL DAUMEN HOCH

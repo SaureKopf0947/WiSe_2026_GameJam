@@ -17,7 +17,8 @@ namespace Shooting
         private bool _isLastArrowTimeTicking = false;
         private float _lastArrowEndTime = 0f;
         private bool _outcomeChecked = false;
-        
+        public float reloadTime = 1f;
+        private float _nextShotTime = 0f;
         public S_GameController gameController;
 
         private void Start()
@@ -37,12 +38,13 @@ namespace Shooting
             if (stateMachine._playerState == PlayerStateMachin.PlayerState.Aiming)
             {
                 if (Mouse.current == null) return;
-                if (Mouse.current.leftButton.wasPressedThisFrame && (currentAmmo > 0))
+                if (Mouse.current.leftButton.wasPressedThisFrame && (currentAmmo > 0) && Time.time > _nextShotTime)
                 {
                     Instantiate(pfeil, firePoint.position, firePoint.rotation);
                     currentAmmo--;
                     CustomEvent.Trigger(gameObject, "Shoot_Sound");
-
+                    _nextShotTime = Time.time + reloadTime;
+                    
                 }
             }
             
