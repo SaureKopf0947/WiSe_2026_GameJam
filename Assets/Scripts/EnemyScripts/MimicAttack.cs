@@ -23,8 +23,8 @@ public class MimicAttack : MonoBehaviour
     //REINSTE PSYCHOSE DIESER SCHEISS CODE, ICH HASSE ALLES BITTE HILF MIR ICH KANN NICHT MEHR
     private void Start()
     {
-        warningMesh = GetComponent<MeshRenderer>();
-        _originalColor = GetComponent<MeshRenderer>().material.color;
+        warningMesh = GetComponentInChildren<MeshRenderer>();
+        _originalColor = GetComponentInChildren<MeshRenderer>().material.color;
         _enemyState = GetComponent<EnemyStateMachine>();
         
     }
