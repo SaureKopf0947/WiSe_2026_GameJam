@@ -26,7 +26,6 @@ namespace Shooting
             currentAmmo = maxAmmo;
             _playerDIe = GetComponent<PlayerDIe>();
             stateMachine = GetComponent<PlayerStateMachin>();
-            firePoint = GetComponentInChildren<Transform>();
         }
         
         

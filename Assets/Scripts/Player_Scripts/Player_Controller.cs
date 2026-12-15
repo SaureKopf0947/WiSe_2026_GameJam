@@ -6,6 +6,7 @@ using UnityEngine.InputSystem.Utilities;
 using UnityEngine.UI;
 using System.Collections;
 using Player_Scripts;
+using Unity.Cinemachine;
 
 public class Player_Controller : MonoBehaviour
 {
