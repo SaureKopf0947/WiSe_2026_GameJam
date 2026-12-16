@@ -296,7 +296,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Shooting
   pfeil: {fileID: 6048938627977334430, guid: 97a96309836ae534b99acdf58c734bfa, type: 3}
   firePoint: {fileID: 7316668694629669185}
-  maxAmmo: 8
+  maxAmmo: 9
   currentAmmo: 0
   stateMachine: {fileID: 0}
   reloadTime: 1.8

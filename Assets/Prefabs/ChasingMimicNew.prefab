@@ -859,7 +859,7 @@ MonoBehaviour:
   isTelegraphing: 0
   telegraphEndTime: 0.2
   telegraphColor: {r: 1, g: 0, b: 0, a: 0}
-  attackRange: 2
+  attackRange: 1
   hasAttacked: 0
   target: {fileID: 0}
   leapTempo: 5
