@@ -4,6 +4,7 @@ using Player_Scripts;
 using Unity.Cinemachine;
 using UnityEngine.AI;
 using UnityEngine.Rendering;
+using Unity.VisualScripting;
 
 public class MimicAttack : MonoBehaviour
 {
@@ -23,6 +24,7 @@ public class MimicAttack : MonoBehaviour
     private float _leapTime = 0.8f;
     public float leapTempo = 3f;
     private Vector3 _leapDirection;
+    public GameObject mimicSounds;
     
     [Header("EnemyState")]
     public afterAttack whatHappenes;
@@ -64,6 +66,7 @@ public class MimicAttack : MonoBehaviour
             Debug.Log("Telegraphing");
             if (target != null)
             {  
+                CustomEvent.Trigger(mimicSounds, "Attack_Sound");
                 animator.SetTrigger("Attack");
                 _isLeaping = true;
                 _endLeap = Time.time + _leapTime;
