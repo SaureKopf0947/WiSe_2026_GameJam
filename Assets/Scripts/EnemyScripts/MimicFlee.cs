@@ -60,6 +60,7 @@ public class MimicFlee : MonoBehaviour
             enemyAgent.isStopped = true;
             mimicAttack.hasAttacked = false;
             _enemyStateMachine.enemyState = EnemyStateMachine.EnemyState.Hidden;
+            _animator.SetBool("isMoving", false);
         }
     }
 
@@ -72,7 +73,6 @@ public class MimicFlee : MonoBehaviour
 
     bool HasArrived()
     {
-        _animator.SetBool("isMoving", false);
         return !enemyAgent.pathPending && enemyAgent.remainingDistance <= enemyAgent.stoppingDistance + 0.1f;
     }
 }

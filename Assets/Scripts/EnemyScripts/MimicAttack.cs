@@ -15,7 +15,7 @@ public class MimicAttack : MonoBehaviour
     public Color telegraphColor;
     
     [Header("Attacking")]
-    public float attackRange = 4f;
+    public float attackRange = 1f;
     public bool hasAttacked = false;
     public Transform target;
     private PlayerDIe killPlayer;
