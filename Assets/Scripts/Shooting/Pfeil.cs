@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using Unity.Cinemachine;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Pfeil : MonoBehaviour
@@ -9,7 +10,6 @@ public class Pfeil : MonoBehaviour
     public float arrowSpeed = 0f;
     public float lifeTime = 0f;
     private MimicAttack _mimicAttack;
-    
 
     void Start()
     {
