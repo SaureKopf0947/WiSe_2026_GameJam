@@ -12,8 +12,15 @@
   <component name="ChangeListManager">
     <list default="true" id="bfe3c1b0-ef04-4b88-8697-f6cd22f41428" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.GameJame_WiSe/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.GameJame_WiSe/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/EnemyDie.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/EnemyDie.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/MimicChase.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/MimicChase.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Map/Tileset.fbx.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/Map/Tileset.fbx.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Mimic/MimicAniFinish.fbx.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/Mimic/MimicAniFinish.fbx.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AnimationController/Mimic_Animation.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/AnimationController/Mimic_Animation.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Game_Scene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Game_Scene.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Game_Scene/NavMesh-Boden 1.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Game_Scene/NavMesh-Boden 1.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/MimicAttack.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/MimicAttack.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/MimicFlee.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/EnemyScripts/MimicFlee.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player_Scripts/Player_Controller.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player_Scripts/Player_Controller.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/TriggerScripts/interactTrigger.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/TriggerScripts/interactTrigger.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,61 +50,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000587840505" />
-      <entry key="MS500" value="1.039537045213815" />
-      <entry key="S2" value="3.124323182827472" />
-      <entry key="S5" value="8.278386693152726" />
-      <entry key="S10" value="12.545659397995244" />
-      <entry key="S30" value="17.031253158434556" />
-      <entry key="S60" value="18.730553307950824" />
-      <entry key="M2" value="21.283955649440742" />
-      <entry key="M5" value="36.54323533399841" />
-      <entry key="M10" value="68.07896497784496" />
-      <entry key="M15" value="95.41339146741937" />
-      <entry key="M30" value="155.0734804928246" />
-      <entry key="H1" value="239.30082047825954" />
-      <entry key="H2" value="395.9826134595803" />
-      <entry key="H4" value="696.9251202961273" />
-      <entry key="D1" value="1829.2288577881482" />
-      <entry key="W1" value="2330.731701670639" />
+      <entry key="MS100" value="1.0000000647744454" />
+      <entry key="MS500" value="1.0365007236000232" />
+      <entry key="S2" value="1.5072975545877192" />
+      <entry key="S5" value="2.5756812867041163" />
+      <entry key="S10" value="3.9880676639957784" />
+      <entry key="S30" value="6.782398832654773" />
+      <entry key="S60" value="8.401133280267018" />
+      <entry key="M2" value="9.541301213480608" />
+      <entry key="M5" value="10.888843358337029" />
+      <entry key="M10" value="14.788138638858742" />
+      <entry key="M15" value="21.386411493242242" />
+      <entry key="M30" value="54.786542179917106" />
+      <entry key="H1" value="135.7190557270575" />
+      <entry key="H2" value="296.6466128481231" />
+      <entry key="H4" value="603.5393704614644" />
+      <entry key="D1" value="1804.3567389338014" />
+      <entry key="W1" value="2355.504997890377" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.244168301870264E-220" />
-      <entry key="S2" value="1.2239505052929392E-55" />
-      <entry key="S5" value="1.0841903622898727E-22" />
-      <entry key="S10" value="1.0412448233229972E-11" />
-      <entry key="S30" value="2.2036004257089406E-4" />
-      <entry key="S60" value="0.016982515332582798" />
-      <entry key="M2" value="0.22575147870830783" />
-      <entry key="M5" value="2.409943205688191" />
-      <entry key="M10" value="7.925707868027602" />
-      <entry key="M15" value="13.019489843340027" />
-      <entry key="M30" value="23.951389810140814" />
-      <entry key="H1" value="38.8301855482716" />
-      <entry key="H2" value="70.72984932572307" />
-      <entry key="H4" value="143.42326009162446" />
-      <entry key="D1" value="417.12439703796815" />
-      <entry key="W1" value="532.7356709572791" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.68547074014414E-218" />
+      <entry key="S5" value="1.0554600840807556E-87" />
+      <entry key="S10" value="5.067294684887109E-44" />
+      <entry key="S30" value="8.309089900360018E-15" />
+      <entry key="S60" value="2.2606138069064232E-7" />
+      <entry key="M2" value="0.0015246403525358665" />
+      <entry key="M5" value="0.351168205371085" />
+      <entry key="M10" value="2.3455923265988115" />
+      <entry key="M15" value="4.893498611522508" />
+      <entry key="M30" value="13.42085591716542" />
+      <entry key="H1" value="29.702584161074213" />
+      <entry key="H2" value="62.131379273668955" />
+      <entry key="H4" value="133.5685970714926" />
+      <entry key="D1" value="421.03643171414353" />
+      <entry key="W1" value="548.1397700593841" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9659363347704532" />
-      <entry key="MS500" value="1.0193401626884182" />
-      <entry key="S2" value="3.057824097054718" />
-      <entry key="S5" value="8.19706718495324" />
-      <entry key="S10" value="12.476930754475639" />
-      <entry key="S30" value="16.997021288935" />
-      <entry key="S60" value="18.723670264830446" />
-      <entry key="M2" value="21.480555856812675" />
-      <entry key="M5" value="38.8984362660528" />
-      <entry key="M10" value="75.93599692471493" />
-      <entry key="M15" value="108.36400240145444" />
-      <entry key="M30" value="178.96601644827766" />
-      <entry key="H1" value="278.084743607629" />
-      <entry key="H2" value="466.67281584536823" />
-      <entry key="H4" value="840.3113137415103" />
-      <entry key="D1" value="2246.336210155109" />
-      <entry key="W1" value="2863.4642626206464" />
+      <entry key="MS100" value="0.0028794581899079957" />
+      <entry key="MS500" value="0.3407946097132699" />
+      <entry key="S2" value="1.210539219135896" />
+      <entry key="S5" value="2.3452234472526046" />
+      <entry key="S10" value="3.7935313679321285" />
+      <entry key="S30" value="6.662677741921115" />
+      <entry key="S60" value="8.324794688770309" />
+      <entry key="M2" value="9.49876469729328" />
+      <entry key="M5" value="11.218849785880524" />
+      <entry key="M10" value="17.117436295930542" />
+      <entry key="M15" value="26.263133166611958" />
+      <entry key="M30" value="68.18509092379678" />
+      <entry key="H1" value="165.39415624653267" />
+      <entry key="H2" value="358.74756729228824" />
+      <entry key="H4" value="737.0755502435118" />
+      <entry key="D1" value="2225.3763120416424" />
+      <entry key="W1" value="2903.6416182570906" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{

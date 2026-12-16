@@ -19,7 +19,7 @@ public class interactTrigger : MonoBehaviour
          interactable = other.GetComponent<IInteractable>();
          if (interactable != null)
          {
-             if (stateMachine.enemyState != EnemyStateMachine.EnemyState.Fleeing)
+             if (stateMachine.enemyState != EnemyStateMachine.EnemyState.Fleeing && stateMachine.enemyState != EnemyStateMachine.EnemyState.Death)
              {
                  stateMachine.enemyState = EnemyStateMachine.EnemyState.Attacking;
              }
@@ -32,7 +32,7 @@ public class interactTrigger : MonoBehaviour
          interactable = other.GetComponent<IInteractable>();
          if (interactable != null)
          {
-             if (stateMachine.enemyState != EnemyStateMachine.EnemyState.Fleeing && _mimicAttack.whatHappenes == MimicAttack.afterAttack.Chase && stateMachine.enemyState != EnemyStateMachine.EnemyState.Death)
+             if (stateMachine.enemyState != EnemyStateMachine.EnemyState.Fleeing && stateMachine.enemyState != EnemyStateMachine.EnemyState.Death && _mimicAttack.whatHappenes == MimicAttack.afterAttack.Chase)
              stateMachine.enemyState = EnemyStateMachine.EnemyState.Chasing;
              playerInteract.ClearCurrentInteractable(interactable);
              Debug.Log("Chasing");

@@ -45,6 +45,10 @@ public class MimicAttack : MonoBehaviour
 
     private void Update()
     {
+        if (_enemyState.enemyState == EnemyStateMachine.EnemyState.Death)
+        {
+            return;
+        }
         target = GameObject.FindGameObjectWithTag("Player").transform;
         if ((_enemyState.enemyState == EnemyStateMachine.EnemyState.Attacking) && !isTelegraphing && !hasAttacked)
         {
@@ -64,7 +68,10 @@ public class MimicAttack : MonoBehaviour
                 animator.SetTrigger("Attack");
                 _isLeaping = true;
                 _endLeap = Time.time + _leapTime;
-                _leapDirection = (target.position - transform.position).normalized;
+                _leapDirection = target.position - transform.position;
+                _leapDirection.y = 0f;
+                _leapDirection.Normalize();
+                transform.rotation = Quaternion.LookRotation(_leapDirection);
             }
         } 
         if (_isLeaping && Time.time < _endLeap)

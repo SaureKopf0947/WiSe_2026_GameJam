@@ -92,7 +92,7 @@ AnimatorStateMachine:
     m_Position: {x: 600, y: -100, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -1805895273904380731}
-    m_Position: {x: 730, y: 20, z: 0}
+    m_Position: {x: 860, y: 20, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 5313247171648996340}
     m_Position: {x: 270, y: -110, z: 0}
@@ -141,7 +141,7 @@ AnimatorState:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Chase
+  m_Name: Move
   m_Speed: 1
   m_CycleOffset: 0
   m_Transitions:

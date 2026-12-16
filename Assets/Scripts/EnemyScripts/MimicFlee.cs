@@ -16,12 +16,14 @@ public class MimicFlee : MonoBehaviour
     private MimicAttack mimicAttack;
     private bool _isAtFleeEnd;
     private EnemyStateMachine.EnemyState? _lastState;
+    private Animator _animator;
     void Start()
     {
         enemyAgent = GetComponent<NavMeshAgent>();
         _enemyStateMachine = GetComponent<EnemyStateMachine>();
         _startPosition = transform.position;
         mimicAttack = GetComponent<MimicAttack>();
+        _animator = GetComponent<Animator>();
     }
 
     void Update()
@@ -63,12 +65,14 @@ public class MimicFlee : MonoBehaviour
 
     void MoveTo(Vector3 targetPosition)
     {
+        _animator.SetBool("isMoving", true);
         enemyAgent.isStopped = false;
         enemyAgent.SetDestination(targetPosition);
     }
 
     bool HasArrived()
     {
+        _animator.SetBool("isMoving", false);
         return !enemyAgent.pathPending && enemyAgent.remainingDistance <= enemyAgent.stoppingDistance + 0.1f;
     }
 }

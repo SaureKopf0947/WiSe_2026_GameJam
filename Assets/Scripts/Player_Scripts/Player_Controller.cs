@@ -120,6 +120,7 @@ public class Player_Controller : MonoBehaviour
     {
         if (hit.gameObject.CompareTag("Enemy"))
         {
+            GetComponentInChildren<PlayerDIe>().Die();
             gameController.currentState = S_GameController.GameState.Death;
         }
     }
