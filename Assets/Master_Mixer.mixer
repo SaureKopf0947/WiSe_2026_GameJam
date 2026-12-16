@@ -14,6 +14,39 @@ AudioMixerEffectController:
   m_SendTarget: {fileID: 0}
   m_EnableWetMix: 0
   m_Bypass: 0
+--- !u!244 &-5658037023175056367
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 1281e3f0170da5c4e82fca119330d21c
+  m_EffectName: Attenuation
+  m_MixLevel: 7910da115ab4c1c479ae8144152d7c64
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!243 &-5448154038082073848
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Enemy_SFX
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: bbf00e616b645db42a1771e6e150e360
+  m_Children: []
+  m_Volume: 0e6d3bf3a6084ac43b472b2843b02694
+  m_Pitch: 2d119d366dc448545977bae3e158a35a
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: -5658037023175056367}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
 --- !u!243 &-5066564618566440408
 AudioMixerGroupController:
   m_ObjectHideFlags: 0
@@ -101,6 +134,8 @@ AudioMixerController:
   m_EnableSuspend: 1
   m_UpdateMode: 0
   m_ExposedParameters:
+  - guid: 0e6d3bf3a6084ac43b472b2843b02694
+    name: Enemy_SFX_Volume
   - guid: fb2048c7142e42c4fbd3f4cc0287995a
     name: Master_Volume
   - guid: 46a63b9a67579e14c93463f36fd54ec7
@@ -115,6 +150,7 @@ AudioMixerController:
     - a487410de1f58bf4ab387a75c7e1746a
     - da1234fe7321535438376f266d331498
     - 0298799b6b371604499e41fdf16f28c2
+    - bbf00e616b645db42a1771e6e150e360
     name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
@@ -131,6 +167,7 @@ AudioMixerGroupController:
   - {fileID: -1430734787771165595}
   - {fileID: -3877082378837166802}
   - {fileID: -5066564618566440408}
+  - {fileID: -5448154038082073848}
   m_Volume: fb2048c7142e42c4fbd3f4cc0287995a
   m_Pitch: 3ea20c3fe67e9674ab337e7464960759
   m_Send: 00000000000000000000000000000000
