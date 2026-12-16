@@ -32,6 +32,8 @@ public class Player_Controller : MonoBehaviour
     [Header("Animation")]
     private Animator _anim;
     
+    
+    
     void Start()
     {
         characterController = GetComponent<CharacterController>();  
@@ -118,7 +120,9 @@ public class Player_Controller : MonoBehaviour
 
     void OnControllerColliderHit(ControllerColliderHit hit)
     {
-        if (hit.gameObject.CompareTag("Enemy"))
+        EnemyStateMachine _enemyStateMachine = hit.gameObject.GetComponent<EnemyStateMachine>();
+        
+        if (hit.gameObject.CompareTag("Enemy") && _enemyStateMachine != null && _enemyStateMachine.enemyState != EnemyStateMachine.EnemyState.Death)
         {
             GetComponentInChildren<PlayerDIe>().Die();
             gameController.currentState = S_GameController.GameState.Death;

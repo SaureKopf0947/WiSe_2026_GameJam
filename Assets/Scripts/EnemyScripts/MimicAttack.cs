@@ -18,7 +18,7 @@ public class MimicAttack : MonoBehaviour
     public bool hasAttacked = false;
     public Transform target;
     private PlayerDIe killPlayer;
-    private bool _isLeaping = false;
+    public bool _isLeaping = false;
     private float _endLeap = 0f;
     private float _leapTime = 0.8f;
     public float leapTempo = 3f;
@@ -40,7 +40,6 @@ public class MimicAttack : MonoBehaviour
         _enemyState = GetComponent<EnemyStateMachine>();
         animator = GetComponent<Animator>();
         _navMeshAgent = GetComponent<NavMeshAgent>();
-        
     }
 
     private void Update()
@@ -85,7 +84,7 @@ public class MimicAttack : MonoBehaviour
             if (target != null) 
             { 
                 if (Vector3.Distance(transform.position, target.position) <= attackRange) 
-                { 
+                {   
                     target.GetComponentInChildren<PlayerDIe>().Die(); 
                     gameController.currentState = S_GameController.GameState.Death;
                 } 
