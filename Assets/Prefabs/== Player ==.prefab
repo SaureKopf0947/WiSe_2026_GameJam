@@ -306,7 +306,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Shooting
   pfeil: {fileID: 6048938627977334430, guid: 97a96309836ae534b99acdf58c734bfa, type: 3}
   firePoint: {fileID: 7316668694629669185}
-  maxAmmo: 9
+  maxAmmo: 10
   currentAmmo: 0
   stateMachine: {fileID: 0}
   reloadTime: 1.8
@@ -408,7 +408,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 0.5
+  m_Volume: 0.4
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -738,7 +738,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.8
   m_Pitch: 1
   Loop: 0
   Mute: 0

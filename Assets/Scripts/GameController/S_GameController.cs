@@ -127,7 +127,7 @@ public class S_GameController : MonoBehaviour
     
     IEnumerator FadeIn()
     {
-        float duration = 2f;
+        float duration = 1f;
         float elapsed = 0f;
 
         Color color = fadeImage.color;
