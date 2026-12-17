@@ -53,7 +53,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.38493362, y: 1, z: 0.420994}
+  m_Size: {x: 0.3856948, y: 1, z: 0.33774704}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!54 &4230605535985712478
 Rigidbody:
@@ -1186,7 +1186,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2471cbbcf9ce0c54b91cbf5664b6d2a3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MimicAttack
-  telegraphDuration: 0.8
+  telegraphDuration: 0.3
   isTelegraphing: 0
   telegraphEndTime: 0.2
   telegraphColor: {r: 1, g: 0, b: 0, a: 0}

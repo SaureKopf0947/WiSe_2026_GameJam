@@ -1512,7 +1512,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2471cbbcf9ce0c54b91cbf5664b6d2a3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MimicAttack
-  telegraphDuration: 0.8
+  telegraphDuration: 0.3
   isTelegraphing: 0
   telegraphEndTime: 0.2
   telegraphColor: {r: 1, g: 0, b: 0, a: 0}

@@ -23,6 +23,7 @@ public class S_GameController : MonoBehaviour
     private bool _deathSequenceStarted = false;
     private bool _winSequenceStarted = false;
     public Image fadeImage;
+    public LootinChest[] lootinChests;
 
     
     
@@ -78,10 +79,7 @@ public class S_GameController : MonoBehaviour
 
     void PlayState()
     {
-        if (GameObject.FindGameObjectsWithTag("Enemy").Length <= 0)
-        {
-            currentState = GameState.Win;
-        }
+        
     }
 
     void WinState()

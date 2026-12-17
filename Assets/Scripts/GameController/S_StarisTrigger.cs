@@ -9,7 +9,6 @@ public class S_StarisTrigger : MonoBehaviour
     public GameObject interactPrompt;
     public Image fadeImage;
     public Transform TP_Point1;
-    public Transform TP_Point2;
     private PlayerInput playerInput;
     private InputAction interactAction;
     private bool playerNearby;

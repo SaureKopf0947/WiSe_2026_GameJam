@@ -264,7 +264,6 @@ MonoBehaviour:
   canDash: 1
   isDashing: 0
   dashTime: 0.2
-  enemyStateMachine: {fileID: 0}
 --- !u!114 &2895434648027369049
 MonoBehaviour:
   m_ObjectHideFlags: 0
