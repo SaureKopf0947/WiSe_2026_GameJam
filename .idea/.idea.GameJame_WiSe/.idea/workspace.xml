@@ -11,34 +11,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bfe3c1b0-ef04-4b88-8697-f6cd22f41428" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Blumentopf.fbx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Blumentopf.fbx.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Fass.fbx.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Fass.fbx.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/FleischKeule.fbx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/FleischKeule.fbx.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Köcher.fbx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Köcher.fbx.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Orange-Halbeorange-Apfel.fbx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Orange-Halbeorange-Apfel.fbx.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Trauben.fbx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Trauben.fbx.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/TruheBK.fbx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/TruheBK.fbx.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Kommode/Kommode_DefaultMaterial_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Kommode/Kommode_DefaultMaterial_Normal.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Obst/Obst_Obst_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Obst/Obst_Obst_Normal.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Ovaltisch/Ovaltisch_WoodTisch_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Ovaltisch/Ovaltisch_WoodTisch_Normal.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Pilar/BigPillar_Pilar_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Pilar/BigPillar_Pilar_Normal.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Teppich/Teppich_DefaultMaterial_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Teppich/Teppich_DefaultMaterial_Normal.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_TeppichBraun/Teppich_DefaultMaterial_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_TeppichBraun/Teppich_DefaultMaterial_Normal.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Tileset_3/RailingLarternSet_Latern_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Tileset_3/RailingLarternSet_Latern_Normal.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Treppe/Treppe_Treppe_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Treppe/Treppe_Treppe_Normal.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Materials/M_Laterne.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/M_Laterne.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Materials/M_Mimic.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/M_Mimic.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Materials/M_Rundtisch.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/M_Rundtisch.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.GameJame_WiSe/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.GameJame_WiSe/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Prefabs/== Player ==.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/== Player ==.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Fackel.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Fackel.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Game_Scene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Game_Scene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Game_Scene/NavMesh-GanzerBoden 4.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Game_Scene/NavMesh-GanzerBoden 4.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Settings/UniversalRenderPipelineGlobalSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Settings/UniversalRenderPipelineGlobalSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -70,61 +47,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.489782536508803E-12" />
-      <entry key="MS500" value="0.005111633091621134" />
-      <entry key="S2" value="0.2673902949447705" />
-      <entry key="S5" value="0.601084057619833" />
-      <entry key="S10" value="0.9460136693555149" />
-      <entry key="S30" value="2.0795763430106953" />
-      <entry key="S60" value="2.824303095057484" />
-      <entry key="M2" value="3.3620933144161222" />
-      <entry key="M5" value="6.248157540405086" />
-      <entry key="M10" value="22.44076354426887" />
-      <entry key="M15" value="46.18795585804713" />
-      <entry key="M30" value="119.96163758523149" />
-      <entry key="H1" value="226.2568487906525" />
-      <entry key="H2" value="372.8651679879119" />
-      <entry key="H4" value="647.5063666960517" />
-      <entry key="D1" value="2031.8252054046402" />
-      <entry key="W1" value="2788.8335643371192" />
+      <entry key="MS100" value="1.0000000001432887" />
+      <entry key="MS500" value="1.0257299094296168" />
+      <entry key="S2" value="2.0192484821592327" />
+      <entry key="S5" value="3.3138902849865235" />
+      <entry key="S10" value="4.20745560798918" />
+      <entry key="S30" value="5.220897794430549" />
+      <entry key="S60" value="5.637772528177948" />
+      <entry key="M2" value="8.353617273137107" />
+      <entry key="M5" value="35.34851441093234" />
+      <entry key="M10" value="80.06051571966546" />
+      <entry key="M15" value="116.84603085296446" />
+      <entry key="M30" value="207.46871582669561" />
+      <entry key="H1" value="330.7869728716509" />
+      <entry key="H2" value="492.38410845420935" />
+      <entry key="H4" value="775.7605281667276" />
+      <entry key="D1" value="2177.3713254155996" />
+      <entry key="W1" value="2946.8433285662863" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000163371057196" />
-      <entry key="S5" value="1.021288326141052" />
-      <entry key="S10" value="1.2740977744757718" />
-      <entry key="S30" value="2.6125588123286736" />
-      <entry key="S60" value="3.5349137649963454" />
-      <entry key="M2" value="4.184519555402859" />
-      <entry key="M5" value="4.866734050150415" />
-      <entry key="M10" value="6.548341053504525" />
-      <entry key="M15" value="9.268018755081497" />
-      <entry key="M30" value="19.52155079990457" />
-      <entry key="H1" value="38.42785033364203" />
-      <entry key="H2" value="69.81754767373043" />
-      <entry key="H4" value="133.19311010265747" />
-      <entry key="D1" value="462.4297934586574" />
-      <entry key="W1" value="638.4303986102219" />
+      <entry key="MS100" value="5.165548050883858E-15" />
+      <entry key="MS500" value="0.0013887474753176991" />
+      <entry key="S2" value="0.19511320450861205" />
+      <entry key="S5" value="0.6438446622054668" />
+      <entry key="S10" value="1.2201586709344254" />
+      <entry key="S30" value="2.155731086490266" />
+      <entry key="S60" value="2.5436251773622005" />
+      <entry key="M2" value="3.08374821324473" />
+      <entry key="M5" value="6.1813926102464904" />
+      <entry key="M10" value="10.897742336326928" />
+      <entry key="M15" value="14.84411878951644" />
+      <entry key="M30" value="26.11920684773766" />
+      <entry key="H1" value="45.90281862904873" />
+      <entry key="H2" value="78.31032731539321" />
+      <entry key="H4" value="142.20009852501713" />
+      <entry key="D1" value="474.05860249344727" />
+      <entry key="W1" value="652.7669537525293" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="9.498583471140651E-4" />
-      <entry key="MS500" value="0.2506144728921511" />
-      <entry key="S2" value="0.9175355461026614" />
-      <entry key="S5" value="1.4359043469261406" />
-      <entry key="S10" value="2.090227697768475" />
-      <entry key="S30" value="4.595638632388859" />
-      <entry key="S60" value="6.292530907661883" />
-      <entry key="M2" value="7.50661654836867" />
-      <entry key="M5" value="11.091108828123469" />
-      <entry key="M10" value="28.959692065163377" />
-      <entry key="M15" value="55.41916291777938" />
-      <entry key="M30" value="139.43591527567224" />
-      <entry key="H1" value="264.63760615448865" />
-      <entry key="H2" value="442.641960099913" />
-      <entry key="H4" value="780.6631976772289" />
-      <entry key="D1" value="2494.235705700137" />
-      <entry key="W1" value="3427.2601838613814" />
+      <entry key="MS100" value="1.3191896050879166E-5" />
+      <entry key="MS500" value="0.12471993016137971" />
+      <entry key="S2" value="1.5628994766204594" />
+      <entry key="S5" value="3.4633963870612456" />
+      <entry key="S10" value="5.056462647377201" />
+      <entry key="S30" value="7.18948113334408" />
+      <entry key="S60" value="8.074237486076681" />
+      <entry key="M2" value="11.365495675274877" />
+      <entry key="M5" value="41.44764795057525" />
+      <entry key="M10" value="90.87569555425087" />
+      <entry key="M15" value="131.61165620826745" />
+      <entry key="M30" value="233.5166242701088" />
+      <entry key="H1" value="376.62887150776805" />
+      <entry key="H2" value="570.6457469046596" />
+      <entry key="H4" value="917.9200556565035" />
+      <entry key="D1" value="2651.4097777914253" />
+      <entry key="W1" value="3599.6063643560265" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -136,23 +113,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "git-widget-placeholder": "main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Standalone Player" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="$PROJECT_DIR$/../../../Build_GameJam/Build_WiSe\GameJame_WiSe.exe" />
