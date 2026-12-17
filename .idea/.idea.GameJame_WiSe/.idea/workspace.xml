@@ -11,13 +11,34 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bfe3c1b0-ef04-4b88-8697-f6cd22f41428" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GameJame_WiSe/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.GameJame_WiSe/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Blumentopf.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Blumentopf.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Fass.fbx.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Fass.fbx.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/FleischKeule.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/FleischKeule.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Köcher.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Köcher.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Orange-Halbeorange-Apfel.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Orange-Halbeorange-Apfel.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Trauben.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/Trauben.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/TruheBK.fbx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/Decoration/TruheBK.fbx.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Kommode/Kommode_DefaultMaterial_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Kommode/Kommode_DefaultMaterial_Normal.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Obst/Obst_Obst_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Obst/Obst_Obst_Normal.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Ovaltisch/Ovaltisch_WoodTisch_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Ovaltisch/Ovaltisch_WoodTisch_Normal.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Pilar/BigPillar_Pilar_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Pilar/BigPillar_Pilar_Normal.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Teppich/Teppich_DefaultMaterial_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Teppich/Teppich_DefaultMaterial_Normal.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_TeppichBraun/Teppich_DefaultMaterial_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_TeppichBraun/Teppich_DefaultMaterial_Normal.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Tileset_3/RailingLarternSet_Latern_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Tileset_3/RailingLarternSet_Latern_Normal.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Treppe/Treppe_Treppe_Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/3D_Asstes/_Texturen/T_Treppe/Treppe_Treppe_Normal.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Materials/M_Laterne.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/M_Laterne.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Materials/M_Mimic.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/M_Mimic.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Materials/M_Rundtisch.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/M_Rundtisch.mat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Prefabs/== Player ==.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/== Player ==.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/ChasingMimicNew.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/ChasingMimicNew.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/MimicHockerMitAnis.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/MimicHockerMitAnis.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Fackel.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Fackel.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Game_Scene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Game_Scene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/GameController/S_GameController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/GameController/S_GameController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/GameController/S_StarisTrigger.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/GameController/S_StarisTrigger.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Game_Scene/NavMesh-GanzerBoden 4.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Game_Scene/NavMesh-GanzerBoden 4.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,61 +70,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000005631411846" />
-      <entry key="MS500" value="1.056250302330351" />
-      <entry key="S2" value="1.5541630518490077" />
-      <entry key="S5" value="2.721074149341357" />
-      <entry key="S10" value="4.553127293213603" />
-      <entry key="S30" value="9.724543366041194" />
-      <entry key="S60" value="15.546190521597513" />
-      <entry key="M2" value="24.956060396141933" />
-      <entry key="M5" value="46.32873890597054" />
-      <entry key="M10" value="79.54834717535998" />
-      <entry key="M15" value="111.47324052643403" />
-      <entry key="M30" value="188.36132416431158" />
-      <entry key="H1" value="283.23737387010607" />
-      <entry key="H2" value="416.3953906147386" />
-      <entry key="H4" value="683.7052543077132" />
-      <entry key="D1" value="2048.406095003829" />
-      <entry key="W1" value="2788.853764027194" />
+      <entry key="MS100" value="3.489782536508803E-12" />
+      <entry key="MS500" value="0.005111633091621134" />
+      <entry key="S2" value="0.2673902949447705" />
+      <entry key="S5" value="0.601084057619833" />
+      <entry key="S10" value="0.9460136693555149" />
+      <entry key="S30" value="2.0795763430106953" />
+      <entry key="S60" value="2.824303095057484" />
+      <entry key="M2" value="3.3620933144161222" />
+      <entry key="M5" value="6.248157540405086" />
+      <entry key="M10" value="22.44076354426887" />
+      <entry key="M15" value="46.18795585804713" />
+      <entry key="M30" value="119.96163758523149" />
+      <entry key="H1" value="226.2568487906525" />
+      <entry key="H2" value="372.8651679879119" />
+      <entry key="H4" value="647.5063666960517" />
+      <entry key="D1" value="2031.8252054046402" />
+      <entry key="W1" value="2788.8335643371192" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.5849201919638958E-23" />
-      <entry key="MS500" value="3.1252520626494313E-5" />
-      <entry key="S2" value="0.1163323993608409" />
-      <entry key="S5" value="0.6363244502061706" />
-      <entry key="S10" value="1.1267064905672768" />
-      <entry key="S30" value="1.6649028269795692" />
-      <entry key="S60" value="1.9819477547991253" />
-      <entry key="M2" value="2.5167367107493046" />
-      <entry key="M5" value="3.9686109222170516" />
-      <entry key="M10" value="7.39379148012189" />
-      <entry key="M15" value="11.568732205928484" />
-      <entry key="M30" value="23.67647959156939" />
-      <entry key="H1" value="42.63352404526668" />
-      <entry key="H2" value="73.18440966925229" />
-      <entry key="H4" value="136.20795279491202" />
-      <entry key="D1" value="462.07341206683463" />
-      <entry key="W1" value="634.3449707504521" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000163371057196" />
+      <entry key="S5" value="1.021288326141052" />
+      <entry key="S10" value="1.2740977744757718" />
+      <entry key="S30" value="2.6125588123286736" />
+      <entry key="S60" value="3.5349137649963454" />
+      <entry key="M2" value="4.184519555402859" />
+      <entry key="M5" value="4.866734050150415" />
+      <entry key="M10" value="6.548341053504525" />
+      <entry key="M15" value="9.268018755081497" />
+      <entry key="M30" value="19.52155079990457" />
+      <entry key="H1" value="38.42785033364203" />
+      <entry key="H2" value="69.81754767373043" />
+      <entry key="H4" value="133.19311010265747" />
+      <entry key="D1" value="462.4297934586574" />
+      <entry key="W1" value="638.4303986102219" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.006258373527842574" />
-      <entry key="MS500" value="0.3897710772968499" />
-      <entry key="S2" value="1.3018217439930377" />
-      <entry key="S5" value="2.932789650851764" />
-      <entry key="S10" value="5.2002190013631875" />
-      <entry key="S30" value="10.997714257277565" />
-      <entry key="S60" value="17.246211830346518" />
-      <entry key="M2" value="27.28688192975135" />
-      <entry key="M5" value="50.188429019308046" />
-      <entry key="M10" value="86.85590078912162" />
-      <entry key="M15" value="122.96142071093175" />
-      <entry key="M30" value="211.9661929900608" />
-      <entry key="H1" value="325.8129224436251" />
-      <entry key="H2" value="489.53469754336663" />
-      <entry key="H4" value="819.8750876242299" />
-      <entry key="D1" value="2510.460085634647" />
-      <entry key="W1" value="3423.194959802349" />
+      <entry key="MS100" value="9.498583471140651E-4" />
+      <entry key="MS500" value="0.2506144728921511" />
+      <entry key="S2" value="0.9175355461026614" />
+      <entry key="S5" value="1.4359043469261406" />
+      <entry key="S10" value="2.090227697768475" />
+      <entry key="S30" value="4.595638632388859" />
+      <entry key="S60" value="6.292530907661883" />
+      <entry key="M2" value="7.50661654836867" />
+      <entry key="M5" value="11.091108828123469" />
+      <entry key="M10" value="28.959692065163377" />
+      <entry key="M15" value="55.41916291777938" />
+      <entry key="M30" value="139.43591527567224" />
+      <entry key="H1" value="264.63760615448865" />
+      <entry key="H2" value="442.641960099913" />
+      <entry key="H4" value="780.6631976772289" />
+      <entry key="D1" value="2494.235705700137" />
+      <entry key="W1" value="3427.2601838613814" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -124,7 +145,7 @@
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cidr.known.project.marker": "true",
-    "git-widget-placeholder": "MAPFIX",
+    "git-widget-placeholder": "main",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
